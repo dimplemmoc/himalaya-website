@@ -6,6 +6,8 @@
     { "source": "/journeys", "destination": "/package.html" },
     { "source": "/our-story", "destination": "/about.html" },
     { "source": "/journal", "destination": "/blog.html" },
+    { "source": "/sitemap", "destination": "/sitemap.html" },
+    { "source": "/sitemap.xml", "destination": "/api/sitemap" },
     { "source": "/admin", "destination": "/admin.html" },
     { "source": "/blog/:slug", "destination": "/blog-details.html?slug=:slug" }
   ],
