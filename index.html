@@ -24,7 +24,7 @@
     <!-- Open Graph SEO -->
 
     <!-- CSS -->
-    <link rel="stylesheet" href="css/style.css?v=20261112-v4">
+    <link rel="stylesheet" href="css/style.css?v=20261121-footer-v1">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -49,28 +49,33 @@
 
         <div class="hero-content">
             <h1 class="hero-title">
-                <span>Not just a trip,</span>
-                <span class="italic">but a way of</span>
-                <span class="italic">life.</span>
+                <span class="italic">Beyond the Routes.</span>
+                <span>Into the Stories.</span>
             </h1>
 
+            <h2 class="hero-subtitle">
+                Somewhere Between Lost and Found. That's Where the Himalayas Begin.
+            </h2>
+
             <p class="hero-description">
-                Live like a local, explore like a friend. Feel the real Himalayas through village stays, local culture, authentic food, and experiences shaped by the people who call these mountains home.
+                For the roads you haven't taken, the stories you haven't heard and the moments that make you want to stay a little longer.
             </p>
 
             <div class="hero-actions">
-                <a href="experience.html" class="explore-btn">
-                    <span>EXPLORE EXPERIENCES</span>
+                <a href="explore.html" class="explore-btn">
+                    <span>EXPLORE THE HIMALAYAS</span>
                     <span class="explore-arrow">→</span>
                 </a>
 
-                <a href="#real-stories" class="story-btn">
-                    <span class="play-circle">
-                        <span class="play-icon"></span>
-                    </span>
-                    <span class="story-text">Watch Our Story</span>
+                <a href="plan-trip.html" class="plan-journey-btn">
+                    <span>PLAN YOUR JOURNEY</span>
+                    <span class="plan-arrow">→</span>
                 </a>
             </div>
+
+            <p class="hero-tagline">
+                <em>Come curious. Leave with a story.</em>
+            </p>
         </div>
 
         <div class="authentic-text">
@@ -85,84 +90,94 @@
         <div class="journey-left">
 
             <h2 class="journey-title">
-                What kind of journey<br>
-                are you looking for?
+                Pick a mood.<br>
+                <span>We'll find a mountain.</span>
             </h2>
 
             <p class="journey-description">
-                Whether you want to unwind in a village, work with a view, explore hidden trails
-                <br>
-                or simply be — we have something for every kind of traveller.
+                Not every traveller is looking for the same thing. And honestly, that's the beauty of it.
             </p>
 
-            <div class="journey-cards">
+            <div class="journey-cards mood-cards">
 
-                <a href="details.html?type=experience&amp;slug=local-village-stays" class="journey-card">
-                    <div class="card-icon">
-                        <svg viewBox="0 0 24 24">
-                            <path d="M3 10.5L12 3l9 7.5"></path>
-                            <path d="M5 9.5V21h14V9.5"></path>
-                            <path d="M9 21v-7h6v7"></path>
-                        </svg>
+                <!-- 1. The Explorers -->
+                <a href="details.html?type=experience&amp;slug=nature-walks" class="journey-card mood-card">
+                    <div class="mood-card-header">
+                        <div class="card-icon">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M14 4l7 14H3L9 8l4 6 1-10z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="mood-name">The Explorers</h3>
                     </div>
-                    <span>Village Stays</span>
+                    <p class="mood-desc">
+                        Mountain passes, winding roads, trekking trails and landscapes that make you stop mid-sentence.
+                    </p>
+                    <div class="mood-punchline">
+                        <span>Less scrolling. More exploring.</span>
+                        <span class="punchline-arrow">→</span>
+                    </div>
                 </a>
 
-                <a href="details.html?type=experience&amp;slug=nature-walks" class="journey-card">
-                    <div class="card-icon">
-                        <svg viewBox="0 0 24 24">
-                            <path d="M20 4C11 4 5 8 5 15c0 2 1 4 3 5"></path>
-                            <path d="M4 20c4-7 9-10 16-12"></path>
-                        </svg>
+                <!-- 2. The Curious -->
+                <a href="details.html?type=experience&amp;slug=kinnaur-food-culture" class="journey-card mood-card">
+                    <div class="mood-card-header">
+                        <div class="card-icon">
+                            <svg viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="9"></circle>
+                                <path d="M12 7v5l3 3"></path>
+                                <circle cx="12" cy="12" r="1.5"></circle>
+                            </svg>
+                        </div>
+                        <h3 class="mood-name">The Curious</h3>
                     </div>
-                    <span>Nature &amp; Forests</span>
+                    <p class="mood-desc">
+                        Village walks, regional food, local traditions and the little details that make every place different.
+                    </p>
+                    <div class="mood-punchline">
+                        <span>The best souvenirs don't fit in a suitcase.</span>
+                        <span class="punchline-arrow">→</span>
+                    </div>
                 </a>
 
-                <a href="details.html?type=experience&amp;slug=kinnaur-food-culture" class="journey-card">
-                    <div class="card-icon">
-                        <svg viewBox="0 0 24 24">
-                            <path d="M6 3v8"></path>
-                            <path d="M3 3v5a3 3 0 0 0 6 0V3"></path>
-                            <path d="M6 11v10"></path>
-                            <path d="M14 3v18"></path>
-                            <path d="M14 3c4 2 5 5 0 7"></path>
-                        </svg>
+                <!-- 3. The Slow Souls -->
+                <a href="details.html?type=experience&amp;slug=local-village-stays" class="journey-card mood-card">
+                    <div class="mood-card-header">
+                        <div class="card-icon">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M12 3v3M5.6 5.6l2.1 2.1M3 12h3M5.6 18.4l2.1-2.1M12 17a5 5 0 1 0 0-10 5 5 0 0 0 0 10z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="mood-name">The Slow Souls</h3>
                     </div>
-                    <span>Local Food</span>
+                    <p class="mood-desc">
+                        Slow mornings, mountain views, peaceful surroundings and absolutely no rush to be anywhere.
+                    </p>
+                    <div class="mood-punchline">
+                        <span>Sometimes, doing nothing is the whole plan.</span>
+                        <span class="punchline-arrow">→</span>
+                    </div>
                 </a>
 
-                <a href="details.html?type=experience&amp;slug=kinnaur-food-culture" class="journey-card">
-                    <div class="card-icon">
-                        <svg viewBox="0 0 24 24">
-                            <circle cx="8" cy="7" r="3"></circle>
-                            <circle cx="17" cy="8" r="2.5"></circle>
-                            <path d="M2 21c0-4 2.5-6 6-6s6 2 6 6"></path>
-                            <path d="M14 15c4 0 7 2 7 6"></path>
-                        </svg>
+                <!-- 4. The Free Spirits -->
+                <a href="details.html?type=package&amp;slug=kumaon-explorer" class="journey-card mood-card">
+                    <div class="mood-card-header">
+                        <div class="card-icon">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M4 19c4-6 8-8 16-8"></path>
+                                <path d="M16 7l4 4-4 4"></path>
+                                <circle cx="6" cy="19" r="2"></circle>
+                            </svg>
+                        </div>
+                        <h3 class="mood-name">The Free Spirits</h3>
                     </div>
-                    <span>Culture &amp; People</span>
-                </a>
-
-                <a href="details.html?type=experience&amp;slug=remote-work" class="journey-card">
-                    <div class="card-icon">
-                        <svg viewBox="0 0 24 24">
-                            <rect x="4" y="5" width="16" height="12" rx="1"></rect>
-                            <path d="M2 20h20"></path>
-                            <path d="M8 20v-3"></path>
-                            <path d="M16 20v-3"></path>
-                        </svg>
+                    <p class="mood-desc">
+                        Road trips, weekend escapes, unexpected detours and plans that get better along the way.
+                    </p>
+                    <div class="mood-punchline">
+                        <span>Take the long way. It's usually the better story.</span>
+                        <span class="punchline-arrow">→</span>
                     </div>
-                    <span>Remote Work Stays</span>
-                </a>
-
-                <a href="details.html?type=experience&amp;slug=stargazing" class="journey-card">
-                    <div class="card-icon">
-                        <svg viewBox="0 0 24 24">
-                            <path d="M12 2l1.7 6.3L20 10l-6.3 1.7L12 18l-1.7-6.3L4 10l6.3-1.7L12 2z"></path>
-                            <path d="M19 16l.7 2.3L22 19l-2.3.7L19 22l-.7-2.3L16 19l2.3-.7L19 16z"></path>
-                        </svg>
-                    </div>
-                    <span>Stargazing</span>
                 </a>
 
             </div>
@@ -309,44 +324,46 @@
         <div class="pillars-container">
             <div class="pillars-header">
                 <span class="pillars-kicker">THE LIVE LOCAL WAY</span>
-                <h2>Travel slow.<br>Belong deeply.</h2>
-                <p>We believe travel shouldn’t be a rushed checklist of tourist spots, but an unhurried immersion into Himalayan mountain life.</p>
+                <h2>Not Just Places.<br>Feelings You'll Want to Relive.</h2>
+                <p>The kind of moments that make you forget about checking your phone. The roads you wish would never end, the mornings you wish could last a little longer and the experiences that become your favourite travel stories.</p>
             </div>
 
             <div class="pillars-grid">
                 <div class="pillar-card">
                     <span class="pillar-step">01</span>
                     <div class="pillar-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
-                            <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M14 4l7 14H3L9 8l4 6 1-10z"></path>
+                            <path d="M10 21l2-5 2 5"></path>
                         </svg>
                     </div>
-                    <h3>Homestays with Soul</h3>
-                    <p>Stay with local families in traditional wooden homes, wake up to valley views, and share stories around a warm kitchen chulha.</p>
+                    <h3>Mountain Roads, Unexpected Stops &amp; Open Views</h3>
+                    <p>Some of the best moments happen between destinations. A winding road, an unplanned stop, a quiet village or a view that makes you want to stay a little longer. Let the mountains decide the pace.</p>
                 </div>
 
                 <div class="pillar-card">
                     <span class="pillar-step">02</span>
                     <div class="pillar-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                            <circle cx="12" cy="12" r="10"></circle>
-                            <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M2 6c3-2 6-2 9 0s6 2 9 0 3-1 4-1"></path>
+                            <path d="M2 12c3-2 6-2 9 0s6 2 9 0 3-1 4-1"></path>
+                            <path d="M2 18c3-2 6-2 9 0s6 2 9 0 3-1 4-1"></path>
                         </svg>
                     </div>
-                    <h3>Native Mountain Guides</h3>
-                    <p>Walk quiet trails guided by villagers who know every pine ridge, hidden stream, shepherd path and folklore by heart.</p>
+                    <h3>Slow Days by the River</h3>
+                    <p>No fixed plans, no rush to get back. Spend the afternoon by the water, dip your feet in the river, enjoy a long lunch and let the day unfold naturally.</p>
                 </div>
 
                 <div class="pillar-card">
                     <span class="pillar-step">03</span>
                     <div class="pillar-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                            <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="4"></circle>
+                            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
                         </svg>
                     </div>
-                    <h3>100% Community Direct</h3>
-                    <p>Your travel expenditure goes directly to local host families, sustaining traditional mountain livelihoods and heritage.</p>
+                    <h3>Mountain Mornings &amp; Local Flavours</h3>
+                    <p>Wake up to the first light over the peaks, breathe in the fresh mountain air and start your day with food rooted in local traditions. From simple homemade meals to regional favourites, experience the mountains beyond the views.</p>
                 </div>
             </div>
         </div>
@@ -413,11 +430,8 @@
         <div class="packages-header">
 
             <div class="header-left">
-                <h2>Our Packages</h2>
-
-                <p>
-                    Curated experiences for every kind of traveller.
-                </p>
+                <span class="packages-kicker">TRAVEL PACKAGES</span>
+                <h2>Pick a Place. Let the Stories Begin.</h2>
             </div>
 
             <a href="package.html" class="view-packages">
@@ -432,14 +446,14 @@
         <div class="packages-grid">
 
             <!-- PACKAGE CARD 1 -->
-            <article class="package-card detail-link-card" data-detail-route="details.html?type=package&amp;slug=kumaon-explorer">
+            <article class="package-card detail-link-card" data-detail-route="details.html?type=package&amp;slug=kinnaur-road-trip">
 
-                <div class="package-image dark-image">
+                <div class="package-image">
                     <img
-                        src="images/pexels-photo-18646435.jpg"
-                        alt="Mountain landscape on the Kumaon Explorer trip"
+                        src="images/k1.jpg"
+                        alt="Take the Long Way Through Kinnaur"
                         loading="lazy"
-                        decoding="async" width="3376" height="6000">
+                        decoding="async" width="1600" height="1066">
                 </div>
 
                 <div class="package-content">
@@ -447,21 +461,21 @@
                     <div class="package-title-row">
 
                         <div>
-                            <h3>Kumaon Explorer</h3>
-                            <span class="package-days">4 Days</span>
+                            <h3>Kinnaur</h3>
+                            <span class="package-days">Take the Long Way Through Kinnaur</span>
                         </div>
 
                         <a
-                            href="details.html?type=package&amp;slug=kumaon-explorer"
+                            href="details.html?type=package&amp;slug=kinnaur-road-trip"
                             class="package-arrow"
-                            aria-label="Explore Kumaon Explorer package">
+                            aria-label="Explore Kinnaur package">
                             →
                         </a>
 
                     </div>
 
                     <p>
-                        Turna, Sonmeri chowk, and nearby hidden gems.
+                        Stop at the little villages along the way, drive past apple orchards, meet the locals and take in the changing landscapes. Kinnaur is the kind of place where you'll probably want to stop more often than you planned.
                     </p>
 
                 </div>
@@ -486,7 +500,7 @@
 
                         <div>
                             <h3>Valley of Flowers</h3>
-                            <span class="package-days">5 Days</span>
+                            <span class="package-days">Worth Every Step</span>
                         </div>
 
                         <a
@@ -499,7 +513,7 @@
                     </div>
 
                     <p>
-                        Blooming trails, alpine views and peaceful village stays.
+                        It's a proper walk to get there, but the valley makes you forget how far you've come. Come during the flowering season, take your time on the trail and enjoy a side of the Himalayas you won't find on an ordinary road trip.
                     </p>
 
                 </div>
@@ -523,8 +537,8 @@
                     <div class="package-title-row">
 
                         <div>
-                            <h3>Garhwal Explore</h3>
-                            <span class="package-days">5 Days</span>
+                            <h3>Garhwal</h3>
+                            <span class="package-days">A Little More Time in the Mountains</span>
                         </div>
 
                         <a
@@ -537,7 +551,7 @@
                     </div>
 
                     <p>
-                        Blooming trails, alpine views and peaceful village stays.
+                        There's more to Garhwal than its famous destinations. Spend time in its villages, explore quieter roads, try local food and discover places you might not have heard about before.
                     </p>
 
                 </div>
@@ -561,8 +575,8 @@
                     <div class="package-title-row">
 
                         <div>
-                            <h3>Char Dham Yatra</h3>
-                            <span class="package-days">7 Days</span>
+                            <h3>Char Dham</h3>
+                            <span class="package-days">A Journey to Remember</span>
                         </div>
 
                         <a
@@ -575,7 +589,7 @@
                     </div>
 
                     <p>
-                        A sacred journey with local insights and comfortable stays.
+                        The early starts, the mountain roads, the temple visits and the people you meet along the way. Char Dham is a journey with many moments, and everyone returns with their own experience of it.
                     </p>
 
                 </div>
@@ -624,51 +638,51 @@
             <div class="faq-accordion">
                 <div class="faq-item">
                     <button class="faq-question" type="button" aria-expanded="false">
-                        <span>What makes travelling with Live Local Himalaya different?</span>
+                        <span>What kind of Himalayan trips can I plan?</span>
                         <span class="faq-icon" aria-hidden="true">+</span>
                     </button>
                     <div class="faq-answer">
-                        <p>We do not operate hurried commercial tours. Our journeys are slow, rooted and meaningful — you stay in verified family homestays, eat regional pahadi food, walk quiet trails with native guides, and connect deeply with the land and its people.</p>
+                        <p>You can explore short mountain getaways, family holidays, road trips, adventure journeys, cultural experiences and longer multi-destination itineraries.</p>
                     </div>
                 </div>
 
                 <div class="faq-item">
                     <button class="faq-question" type="button" aria-expanded="false">
-                        <span>Are village homestays safe, hygienic and comfortable?</span>
+                        <span>Can I get a customised travel itinerary?</span>
                         <span class="faq-icon" aria-hidden="true">+</span>
                     </button>
                     <div class="faq-answer">
-                        <p>Yes, absolutely. Every homestay is personally visited and vetted by our team. You get clean bedding, private rooms, warm blankets, hygienic home-cooked meals, and clean washrooms with hot water facilities.</p>
+                        <p>Yes. Share your preferred destinations, travel dates, group size, interests and budget so your travel plans can be put together around your requirements.</p>
                     </div>
                 </div>
 
                 <div class="faq-item">
                     <button class="faq-question" type="button" aria-expanded="false">
-                        <span>Can you customize a trip for our dates, budget or group?</span>
+                        <span>Which is the best time to visit the Himalayas?</span>
                         <span class="faq-icon" aria-hidden="true">+</span>
                     </button>
                     <div class="faq-answer">
-                        <p>Yes! Whether you are a solo traveller looking for remote work stays, a couple seeking quiet riverside cottages, or a family wanting a relaxed cultural holiday, we curate an itinerary tailored specifically to your rhythm.</p>
+                        <p>It depends on the destination and the experience you're looking for. Summer, winter, monsoon and autumn all offer different landscapes and travel conditions. Check destination-specific weather and road conditions before travelling.</p>
                     </div>
                 </div>
 
                 <div class="faq-item">
                     <button class="faq-question" type="button" aria-expanded="false">
-                        <span>Which seasons are best for visiting the Himalayas?</span>
+                        <span>Do you help with accommodation and transport?</span>
                         <span class="faq-icon" aria-hidden="true">+</span>
                     </button>
                     <div class="faq-answer">
-                        <p>Spring (March–May) brings apple blossoms and pleasant weather; Summer (June–August) is great for high-altitude valleys like Spiti; Autumn (September–November) offers crystal-clear skies and golden foliage; Winter (December–February) is magical for snow lovers and quiet retreats.</p>
+                        <p>You can enquire about available accommodation and transportation arrangements as part of your trip planning.</p>
                     </div>
                 </div>
 
                 <div class="faq-item">
                     <button class="faq-question" type="button" aria-expanded="false">
-                        <span>How do I book or get started with planning?</span>
+                        <span>Can I plan a trip with family or friends?</span>
                         <span class="faq-icon" aria-hidden="true">+</span>
                     </button>
                     <div class="faq-answer">
-                        <p>You can browse our curated packages or click on "Plan Your Trip" in the header to share your preferences, dates and style. Our team will get back to you with a personalized, thoughtful plan.</p>
+                        <p>Absolutely. Your itinerary can be planned around the group size, travel pace, interests and comfort requirements.</p>
                     </div>
                 </div>
             </div>
@@ -691,16 +705,16 @@
                 </div>
 
                 <h2>
-                    Ready to experience<br>
-                    the real Himalayas?
+                    Maybe the best thing you can do for yourself<br>
+                    is take a different road.
                 </h2>
 
                 <p>
-                    Let’s plan your journey — your way.
+                    The mountains are waiting. Your story is yours to write.
                 </p>
 
-                <a href="contact.html" class="cta-button">
-                    GET IN TOUCH
+                <a href="plan-trip.html" class="cta-button">
+                    START YOUR JOURNEY
                     <span aria-hidden="true">→</span>
                 </a>
 
@@ -795,7 +809,8 @@
                 </div>
 
                 <p class="footer-tagline">
-                    Real People • Real Places • Deeper Journeys
+                    <span class="footer-tagline-title">Beyond the Routes. Into the Stories.</span>
+                    <span class="footer-tagline-text">Discover the Himalayas through places, people, experiences and journeys worth remembering.</span>
                 </p>
 
 
