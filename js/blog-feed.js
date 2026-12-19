@@ -35,7 +35,7 @@
 
   function normalizePost(post) {
     var rawTitle = post.h1 || post.title || "Story";
-    if (typeof rawTitle === "string") {
+    if (typeof rawTitle === "string" && !post.preserve_h1) {
       rawTitle = rawTitle.replace(/\bHIMALAYA\s+FOOD\b/gi, "LOCAL FOOD")
                          .replace(/\bHIMALAYAN\s+FOOD\b/gi, "LOCAL FOOD")
                          .replace(/\bHIMALAYAS?\b/gi, "LOCAL");

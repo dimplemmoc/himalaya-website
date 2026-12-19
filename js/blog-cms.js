@@ -36,7 +36,7 @@
 
   function renderCard(post) {
     var title = post.h1 || post.title || "Local Story";
-    if (typeof title === "string") {
+    if (typeof title === "string" && !post.preserve_h1) {
       title = title.replace(/\bHIMALAYA\s+FOOD\b/gi, "LOCAL FOOD")
                    .replace(/\bHIMALAYAN\s+FOOD\b/gi, "LOCAL FOOD")
                    .replace(/\bHIMALAYAS?\b/gi, "LOCAL");

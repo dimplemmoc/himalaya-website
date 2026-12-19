@@ -110,6 +110,80 @@ body.blog-detail-page {
     margin: 0 0 20px;
 }
 
+.article-body-content h2,
+.article-body-content h3 {
+    margin: 36px 0 14px;
+    font-family: "Playfair Display", Georgia, serif;
+    font-weight: 500;
+    line-height: 1.25;
+    color: #17372c;
+}
+
+.article-body-content h3 {
+    font-size: clamp(23px, 2.4vw, 30px);
+}
+
+.article-body-content ul {
+    margin: 14px 0 26px;
+    padding-left: 22px;
+}
+
+.article-body-content li {
+    margin-bottom: 10px;
+    line-height: 1.7;
+    color: #4a5e56;
+}
+
+.article-body-content a {
+    color: #173e31;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.article-cta-box {
+    margin-top: 36px;
+    padding: 26px 28px;
+    background: #f3f6f4;
+    border: 1px solid #dce5df;
+    border-left: 4px solid #173e31;
+    border-radius: 8px;
+}
+
+.article-cta-box .article-related-exp {
+    margin: 0 0 10px;
+    font-size: 15.5px;
+    color: #17372c;
+}
+
+.article-cta-box .article-cta-text {
+    margin: 0 0 18px;
+    font-size: 16px;
+    color: #4a5e56;
+}
+
+.article-cta-box .article-cta-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 22px;
+    background: #173e31;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.article-cta-box .article-cta-link:hover {
+    background: #0f2c22;
+    transform: translateY(-1px);
+    color: #ffffff;
+}
+
 /* Sticky Enquiry Plan Card */
 .journey-plan-card {
     background: #ffffff;

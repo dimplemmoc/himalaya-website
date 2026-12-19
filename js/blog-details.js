@@ -73,7 +73,7 @@
 
   function renderPost(post) {
     var mainTitle = post.h1 || post.title || "Local Story";
-    if (typeof mainTitle === "string") {
+    if (typeof mainTitle === "string" && !post.preserve_h1) {
       mainTitle = mainTitle.replace(/\bHIMALAYA\s+FOOD\b/gi, "LOCAL FOOD")
                            .replace(/\bHIMALAYAN\s+FOOD\b/gi, "LOCAL FOOD")
                            .replace(/\bHIMALAYAS?\b/gi, "LOCAL");
@@ -179,12 +179,17 @@
     setText("article-style", post.style || "Village homestay");
 
     // SEO updates
+    var metaDesc = post.meta_description || post.description || post.excerpt || "";
     if (post.slug) {
       var canonical = window.location.origin + "/blog-details.html?slug=" + encodeURIComponent(post.slug);
       setMeta('link[rel="canonical"]', "href", canonical);
       setMeta('meta[property="og:url"]', "content", canonical);
     }
+    setMeta('meta[name="description"]', "content", metaDesc);
     setMeta('meta[property="og:title"]', "content", seoTitle);
+    setMeta('meta[property="og:description"]', "content", metaDesc);
+    setMeta('meta[name="twitter:title"]', "content", seoTitle);
+    setMeta('meta[name="twitter:description"]', "content", metaDesc);
   }
 
   async function start() {
