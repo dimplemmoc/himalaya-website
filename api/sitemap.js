@@ -52,7 +52,7 @@ const DEFAULT_BLOG_POSTS = [
   { slug: "beyond-the-tourist-trail-kumaon", lastmod: "2026-12-20" },
   { slug: "pahadi-cuisine-explained", lastmod: "2026-12-20" },
   { slug: "discover-life-in-high-himalayas-uttarakhand", lastmod: "2026-12-20" },
-  { slug: "sacred-groves-and-traditions", lastmod: "2026-09-15" }
+  { slug: "sacred-groves-and-traditions", lastmod: "2026-12-20" }
 ];
 
 function escapeXml(value) {
