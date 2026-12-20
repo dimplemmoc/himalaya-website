@@ -23,16 +23,33 @@ body.blog-detail-page {
     background: #fbfbf8;
 }
 
+/* Keep hero height flexible so long titles never clip the Back to Stories link */
+body.blog-detail-page .journey-detail-hero {
+    height: auto;
+    min-height: min(62vh, 560px);
+}
+
+body.blog-detail-page .journey-detail-hero-copy {
+    padding: 48px 0 58px;
+}
+
+body.blog-detail-page .journey-detail-hero h1 {
+    max-width: 980px;
+    font-size: clamp(32px, 4.2vw, 56px);
+    letter-spacing: -1px;
+    line-height: 1.12;
+}
+
 /* Ensure smooth back link in hero */
 .journey-back-link {
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    margin-bottom: 35px;
-    color: rgba(255, 255, 255, 0.9);
-    font-size: 13.5px;
+    margin-bottom: 32px;
+    color: rgba(255, 255, 255, 0.92);
+    font-size: 14px;
     font-weight: 600;
-    letter-spacing: 0.5px;
+    letter-spacing: 0.4px;
     text-decoration: none;
     transition: transform 0.2s ease, color 0.2s ease;
 }
@@ -277,6 +294,14 @@ body.blog-detail-page {
 }
 
 @media (max-width: 550px) {
+    body.blog-detail-page .journey-detail-hero {
+        min-height: 420px;
+    }
+
+    body.blog-detail-page .journey-detail-hero-copy {
+        padding: 36px 0 44px;
+    }
+
     .journey-detail-gallery {
         grid-template-columns: 1fr;
     }
