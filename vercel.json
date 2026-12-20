@@ -1,11 +1,14 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    { "source": "/blog", "destination": "/journal", "permanent": true },
+    { "source": "/blog.html", "destination": "/journal", "permanent": true }
+  ],
   "rewrites": [
     { "source": "/explore", "destination": "/experience.html" },
     { "source": "/journeys", "destination": "/package.html" },
     { "source": "/our-story", "destination": "/about.html" },
-    { "source": "/journal", "destination": "/blog.html" },
     { "source": "/sitemap", "destination": "/sitemap.html" },
     { "source": "/sitemap.xml", "destination": "/api/sitemap" },
     { "source": "/admin", "destination": "/admin.html" },
