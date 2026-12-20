@@ -48,7 +48,7 @@ const DEFAULT_BLOG_POSTS = [
   { slug: "stay-in-local-villages", lastmod: "2026-10-04" },
   { slug: "nature-walks-and-forest-trails", lastmod: "2026-12-19" },
   { slug: "stargazing-nights", lastmod: "2026-12-20" },
-  { slug: "remote-work-stays", lastmod: "2026-10-01" },
+  { slug: "remote-work-stays", lastmod: "2026-12-20" },
   { slug: "beyond-the-tourist-trail-tirthan", lastmod: "2026-09-28" },
   { slug: "pahadi-cuisine-explained", lastmod: "2026-09-25" },
   { slug: "discover-life-spiti-valley", lastmod: "2026-09-20" },
