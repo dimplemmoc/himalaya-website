@@ -51,7 +51,7 @@ const DEFAULT_BLOG_POSTS = [
   { slug: "remote-work-stays", lastmod: "2026-12-20" },
   { slug: "beyond-the-tourist-trail-kumaon", lastmod: "2026-12-20" },
   { slug: "pahadi-cuisine-explained", lastmod: "2026-12-20" },
-  { slug: "discover-life-spiti-valley", lastmod: "2026-09-20" },
+  { slug: "discover-life-in-high-himalayas-uttarakhand", lastmod: "2026-12-20" },
   { slug: "sacred-groves-and-traditions", lastmod: "2026-09-15" }
 ];
 
