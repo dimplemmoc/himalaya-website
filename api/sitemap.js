@@ -2,7 +2,7 @@
 // Serves /sitemap.xml via vercel.json rewrite, combining static routes + live Supabase CMS blog posts.
 const { supabaseQuery } = require("./_db");
 
-const BASE_URL = process.env.SITE_URL || "https://himalayawebsite.vercel.app";
+const BASE_URL = process.env.SITE_URL || "https://himalaya-website-ten.vercel.app";
 const DEFAULT_LASTMOD = "2026-12-16";
 
 const CORE_PAGES = [

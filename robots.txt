@@ -5,4 +5,4 @@ Disallow: /admin.html
 Disallow: /admin-demo.html
 Disallow: /setup-admin.php
 Disallow: /api/
-Sitemap: https://himalayawebsite.vercel.app/sitemap.xml
+Sitemap: https://himalaya-website-ten.vercel.app/sitemap.xml
