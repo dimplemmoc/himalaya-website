@@ -496,7 +496,7 @@
     }
 
     try {
-      var queryUrl = sbUrl + "/rest/v1/blog_posts?select=id,h1,seo_title,slug,category_id,category_label,excerpt,content_html,featured_image_url,featured_image_alt,published_at,created_at,status,target_url,anchor_text,link_type,is_sponsored&deleted_at=is.null&order=created_at.desc&_t=" + Date.now();
+      var queryUrl = sbUrl + "/rest/v1/blog_posts?select=id,h1,seo_title,slug,category_id,category_label,excerpt,content_html,featured_image_url,featured_image_alt,published_at,created_at,status,target_url,anchor_text,link_type,is_sponsored&deleted_at=is.null&order=created_at.desc";
       var postsRes = await fetch(queryUrl, {
         headers: { "apikey": sbKey, "Authorization": "Bearer " + sbKey }
       });

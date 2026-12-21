@@ -154,7 +154,7 @@
     // 1. Fetch from Supabase
     if (sbUrl && sbKey) {
       try {
-        var queryUrl = sbUrl + "/rest/v1/blog_posts?select=id,h1,seo_title,slug,category_label,excerpt,content_html,featured_image_url,featured_image_alt,published_at,created_at,status&status=eq.published&deleted_at=is.null&order=created_at.desc&_t=" + Date.now();
+        var queryUrl = sbUrl + "/rest/v1/blog_posts?select=id,h1,seo_title,slug,category_label,excerpt,content_html,featured_image_url,featured_image_alt,published_at,created_at,status&status=eq.published&deleted_at=is.null&order=created_at.desc";
         var res = await fetch(queryUrl, {
           headers: { "apikey": sbKey, "Authorization": "Bearer " + sbKey },
           cache: "no-store"
