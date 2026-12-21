@@ -557,8 +557,8 @@
                     saved = true;
                 } else {
                     // 2. Direct Supabase REST Fallback
-                    const sbUrl = window.HIMALAYA_SUPABASE_URL || "https://lwikffrqszlrxsbihnfb.supabase.co";
-                    const sbKey = window.HIMALAYA_SUPABASE_PUBLISHABLE_KEY || "sb_publishable_JVp0G8FxSfY1oyiAKvwRpg_f3lNKk28";
+                    const sbUrl = window.HIMALAYA_SUPABASE_URL || "https://cwhqpfdncpnakztxkoxk.supabase.co";
+                    const sbKey = window.HIMALAYA_SUPABASE_PUBLISHABLE_KEY || "sb_publishable_wUuJt7BUd_LpMTxoDnIikA_ze_mT7xI";
                     const sbRes = await fetch(sbUrl + "/rest/v1/trip_inquiries", {
                         method: "POST",
                         headers: { "apikey": sbKey, "Authorization": "Bearer " + sbKey, "Content-Type": "application/json" },

@@ -27,8 +27,8 @@ async function queryPg(sqlText, params = []) {
 }
 
 // Supabase fallback helper
-const SUPABASE_URL = process.env.SUPABASE_URL || "https://lwikffrqszlrxsbihnfb.supabase.co";
-const SUPABASE_KEY = process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.SUPABASE_ANON_KEY || "sb_publishable_JVp0G8FxSfY1oyiAKvwRpg_f3lNKk28";
+const SUPABASE_URL = process.env.SUPABASE_URL || "https://cwhqpfdncpnakztxkoxk.supabase.co";
+const SUPABASE_KEY = process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.SUPABASE_ANON_KEY || "sb_publishable_wUuJt7BUd_LpMTxoDnIikA_ze_mT7xI";
 
 async function supabaseQuery(endpoint, options = {}) {
   const url = `${SUPABASE_URL}/rest/v1/${endpoint}`;
