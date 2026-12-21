@@ -219,28 +219,4 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  <url>
-    <loc>https://himalayawebsite.vercel.app/blog-details?slug=spiti-valley-slow-travel-guide</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://himalayawebsite.vercel.app/blog-details?slug=tirthan-valley-hidden-river-villages</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://himalayawebsite.vercel.app/blog-details?slug=autumn-in-kinnaur-apple-orchards</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://himalayawebsite.vercel.app/blog-details?slug=choosing-a-responsible-mountain-homestay</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
 </urlset>
