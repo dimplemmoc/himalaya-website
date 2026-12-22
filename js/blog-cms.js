@@ -70,6 +70,15 @@
       excerpt: "Discover the idea behind Live Local Himalaya and our vision to connect travellers with Uttarakhand's local communities, culture, nature and village experiences.",
       category_label: "OUR STORY • LIVE LOCAL HIMALAYA",
       preserve_h1: true
+    },
+    "stay-in-local-villages": {
+      h1: "Stay in Local Villages of Uttarakhand: Experience the Real Himalayan Life",
+      title: "Stay in Local Villages of Uttarakhand: Experience the Real Himalayan Life",
+      seo_title: "Village Stays in Uttarakhand | Experience Local Himalayan Life",
+      meta_description: "Discover village stays in Uttarakhand, traditional homestays, local food, mountain culture, nature walks and peaceful Himalayan surroundings.",
+      excerpt: "Discover village stays in Uttarakhand, traditional homestays, local food, mountain culture, nature walks and peaceful Himalayan surroundings.",
+      category_label: "VILLAGE LIFE • UTTARAKHAND",
+      preserve_h1: true
     }
   };
 
