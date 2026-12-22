@@ -43,6 +43,15 @@
       excerpt: "Explore the beauty of the Himalayas in Uttarakhand, from snow-covered peaks and green valleys to mountain villages, forests and local culture.",
       category_label: "MOUNTAINS • NATURE & CULTURE",
       preserve_h1: true
+    },
+    "himalaya-food-5355": {
+      h1: "Himalayan Food: Discover the Traditional Flavours of Uttarakhand",
+      title: "Himalayan Food: Discover the Traditional Flavours of Uttarakhand",
+      seo_title: "Traditional Himalayan Food of Uttarakhand | Pahadi Cuisine",
+      meta_description: "Discover traditional food of Uttarakhand, including Kumaoni and Garhwali dishes, local ingredients, mountain recipes and Pahadi food culture.",
+      excerpt: "Discover traditional food of Uttarakhand, including Kumaoni and Garhwali dishes, local ingredients, mountain recipes and Pahadi food culture.",
+      category_label: "FOOD • PAHADI CUISINE",
+      preserve_h1: true
     }
   };
 

@@ -77,6 +77,74 @@
         "<p>At Live Local Himalaya, we believe the best way to experience the mountains is to connect with their landscapes, people and traditions.</p>" +
         "<p>Discover Uttarakhand through local experiences, village stays, nature walks and meaningful journeys.</p>" +
         "<p><strong>Explore Uttarakhand with Live Local Himalaya and experience the mountains beyond ordinary tourism.</strong></p>"
+    },
+    "himalaya-food-5355": {
+      slug: "himalaya-food-5355",
+      preserve_h1: true,
+      exact_seo_title: true,
+      h1: "Himalayan Food: Discover the Traditional Flavours of Uttarakhand",
+      title: "Himalayan Food: Discover the Traditional Flavours of Uttarakhand",
+      seo_title: "Traditional Himalayan Food of Uttarakhand | Pahadi Cuisine",
+      meta_description: "Discover traditional food of Uttarakhand, including Kumaoni and Garhwali dishes, local ingredients, mountain recipes and Pahadi food culture.",
+      category_label: "FOOD • PAHADI CUISINE",
+      place: "Kumaon & Garhwal, Uttarakhand",
+      length: "Flexible",
+      style: "Local food and village stays",
+      headline: "Himalayan Food: Discover the Traditional Flavours of Uttarakhand",
+      description: "Food is one of the best ways to understand the culture and lifestyle of a region. In Uttarakhand, traditional Himalayan food reflects the mountains, climate, local agriculture and everyday life of the people.",
+      highlights: [
+        "<strong>Mandua (finger millet):</strong> A staple mountain grain used in traditional flatbreads and meals.",
+        "<strong>Jhangora (barnyard millet):</strong> Used in wholesome mountain dishes and traditional sweets.",
+        "<strong>Bhatt (black soybean):</strong> The signature ingredient behind flavourful Kumaoni preparations.",
+        "<strong>Gahat (horse gram):</strong> A nutritious pulse treasured across Himalayan households.",
+        "<strong>Seasonal green vegetables, local pulses and herbs:</strong> Fresh ingredients deeply tied to mountain diets."
+      ],
+      content_html:
+        "<p>Popularly known as Pahadi cuisine, the food traditions of Kumaon and Garhwal are known for their local ingredients, simple cooking methods and distinctive flavours.</p>" +
+        "<p>From nutritious lentil preparations to millet-based breads and traditional sweets, every dish has a story connected with mountain life.</p>" +
+        "<h3>What Makes Uttarakhand's Food Special?</h3>" +
+        "<p>Traditional Pahadi cooking often uses ingredients that are locally grown or available in the region.</p>" +
+        "<p>These include:</p>" +
+        "<ul>" +
+          "<li>Mandua (finger millet).</li>" +
+          "<li>Jhangora (barnyard millet).</li>" +
+          "<li>Bhatt (black soybean).</li>" +
+          "<li>Gahat (horse gram).</li>" +
+          "<li>Seasonal green vegetables.</li>" +
+          "<li>Local pulses and herbs.</li>" +
+        "</ul>" +
+        "<p>These ingredients have traditionally been an important part of mountain diets.</p>" +
+        "<h3>Popular Kumaoni Dishes</h3>" +
+        "<p>Kumaon has a rich culinary heritage. Some popular dishes include:</p>" +
+        "<ul>" +
+          "<li><strong>Aloo Ke Gutke:</strong> A traditional potato preparation cooked with local spices.</li>" +
+          "<li><strong>Bhatt Ki Churkani:</strong> A flavourful dish made using black soybeans.</li>" +
+          "<li><strong>Gahat Ki Dal:</strong> A traditional horse gram preparation enjoyed in many Kumaoni households.</li>" +
+          "<li><strong>Kafuli:</strong> A nutritious preparation made with leafy greens.</li>" +
+          "<li><strong>Bal Mithai:</strong> A famous sweet associated with Almora and the Kumaon region.</li>" +
+        "</ul>" +
+        "<h3>Traditional Garhwali Food</h3>" +
+        "<p>Garhwal also has its own distinctive food traditions.</p>" +
+        "<p>Some well-known dishes include:</p>" +
+        "<ul>" +
+          "<li><strong>Chainsoo:</strong> A traditional preparation made from roasted black gram.</li>" +
+          "<li><strong>Phaanu:</strong> A lentil-based dish prepared in different regional styles.</li>" +
+          "<li><strong>Kafuli:</strong> A popular green vegetable preparation found in the region.</li>" +
+          "<li><strong>Mandua Roti:</strong> A traditional flatbread made using finger millet flour.</li>" +
+          "<li><strong>Jhangora Ki Kheer:</strong> A sweet dish prepared using barnyard millet.</li>" +
+        "</ul>" +
+        "<h3>Food and Mountain Lifestyle</h3>" +
+        "<p>Traditional mountain food is closely connected with farming seasons, family traditions and local resources.</p>" +
+        "<p>Many recipes are passed down through generations, with each household adding its own cooking style.</p>" +
+        "<p>Food also plays an important role in local festivals, celebrations and community gatherings.</p>" +
+        "<h3>Experience Pahadi Food During Your Stay</h3>" +
+        "<p>Travelling through Uttarakhand gives you an opportunity to explore regional food beyond regular restaurant menus.</p>" +
+        "<p>During a village stay, you may get the chance to enjoy home-cooked meals, learn about local ingredients and understand traditional cooking practices.</p>" +
+        "<p>The experience depends on the destination, local hosts and seasonal availability.</p>" +
+        "<h3>Taste the Real Flavours of Uttarakhand</h3>" +
+        "<p>At Live Local Himalaya, we believe local food is an important part of understanding mountain culture.</p>" +
+        "<p>Explore Uttarakhand through its traditional recipes, local communities and authentic food experiences.</p>" +
+        "<p><strong>Plan a village stay and discover the traditional flavours of Uttarakhand.</strong></p>"
     }
   };
 
