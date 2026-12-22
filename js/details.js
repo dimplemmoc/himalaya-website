@@ -13,14 +13,59 @@
             highlights: ["A warm welcome from people who know the place by heart", "Slow village walks and time to explore at your own pace", "Home-cooked local food and stories shared over tea"]
         },
         "nature-walks": {
-            type: "experience", title: "Nature Walks & Forest Trails", category: "NATURE & ADVENTURE",
+            type: "experience",
+            title: "Nature Walks & Forest Trails in the Himalayas",
+            seoTitle: "Himalayan Nature Walks & Forest Trails | Live Local Himalaya",
+            metaDescription: "Explore peaceful Himalayan forest trails, village paths and scenic nature walks. Discover mountain landscapes, local culture and slow travel.",
+            category: "NATURE & ADVENTURE",
             image: "images/pexels-anuj-yadav-34803963-8735480 (1).jpg", imageAlt: "Forest trail in the Himalayas",
             gallery: ["images/pexels-ahmet-ciftci-1413580052-35749293.jpg", "images/pexels-ex-route-adventures-656223369-20282345.jpg"],
             meta: "Himalayan forests · Half day or full day", place: "Himalayan forest trails", length: "Half or full day", style: "Guided nature walk",
             price: "Ask for a quote", categoryLine: "NATURE • FOREST TRAILS",
-            headline: "Walk slower. Notice more.",
-            description: "Follow quiet paths beneath cedar and pine, breathe the cool mountain air, and take in the changing light along the trail. Local guides share their knowledge of the landscape while leaving plenty of space to pause, listen and enjoy the walk.",
-            highlights: ["A locally guided route chosen for the season and your pace", "Forest sounds, mountain views and unhurried stops along the way", "A thoughtful walk for curious beginners and regular hikers alike"]
+            headline: "Discover the Himalayas One Step at a Time",
+            description: "The Himalayas are not just about high mountain peaks and challenging treks. Sometimes, the most beautiful experiences begin with a simple walk through a forest, a quiet village path or a scenic mountain trail.",
+            paragraphs: [
+                "The Himalayas are not just about high mountain peaks and challenging treks. Sometimes, the most beautiful experiences begin with a simple walk through a forest, a quiet village path or a scenic mountain trail.",
+                "Nature walks offer an opportunity to slow down, breathe fresh mountain air and discover the natural beauty of the Himalayas. Listen to birds, observe seasonal plants, explore traditional villages and enjoy landscapes that change with every turn."
+            ],
+            highlightsTitle: "What You Can Experience",
+            highlights: [
+                { label: "Forest Trails", text: "Walk through peaceful forests surrounded by trees, mountain views and natural landscapes." },
+                { label: "Village Walks", text: "Discover traditional Himalayan villages, local architecture, agricultural fields and everyday mountain life." },
+                { label: "Birdwatching & Nature Observation", text: "Observe local birds, plants and the natural environment without disturbing wildlife." },
+                { label: "Scenic Mountain Views", text: "Enjoy beautiful viewpoints, peaceful surroundings and photography opportunities." },
+                { label: "Slow Travel", text: "Experience the mountains without rushing from one tourist attraction to another." }
+            ],
+            sections: [
+                {
+                    heading: "Why Choose a Nature Walk?",
+                    paragraphs: [
+                        "Nature walks are suitable for travellers who want to connect with the outdoors and explore destinations beyond conventional sightseeing.",
+                        "Whether you prefer a gentle morning walk or a longer forest trail, routes can be selected according to your fitness level, destination and local conditions."
+                    ]
+                },
+                {
+                    heading: "Best Time to Visit",
+                    paragraphs: [
+                        "Spring, summer and autumn generally offer pleasant opportunities for outdoor walks, depending on the destination. Winter experiences depend on snow, weather and trail accessibility."
+                    ]
+                },
+                {
+                    heading: "Travel Responsibly",
+                    paragraphs: [
+                        "Respect local communities, avoid littering, stay on suitable trails and follow local guidance. Protect the natural environment and leave no trace behind."
+                    ]
+                },
+                {
+                    heading: "Experience the Mountains Differently",
+                    paragraphs: [
+                        "Discover forest trails, village paths and peaceful Himalayan surroundings with Live Local Himalaya."
+                    ]
+                }
+            ],
+            ctaHeading: "Plan Your Nature Experience",
+            ctaNote: "Contact us to explore suitable walking routes and nature experiences.",
+            ctaLabel: "PLAN YOUR NATURE EXPERIENCE"
         },
         "stargazing": {
             type: "experience", title: "Stargazing Nights", category: "NIGHT SKY",
@@ -227,9 +272,11 @@
             return;
         }
 
-        var title = item.title + " | Live Local Himalaya";
-        var description = item.description.replace(/\s+/g, " ").trim();
-        if (description.length > 160) description = description.slice(0, 157).replace(/\s+\S*$/, "") + "…";
+        var title = item.seoTitle || (item.title + " | Live Local Himalaya");
+        var description = (item.metaDescription || item.description).replace(/\s+/g, " ").trim();
+        if (!item.metaDescription && description.length > 160) {
+            description = description.slice(0, 157).replace(/\s+\S*$/, "") + "…";
+        }
         var canonical = window.location.origin + window.location.pathname +
             "?type=" + encodeURIComponent(type) + "&slug=" + encodeURIComponent(getParameter("slug"));
         var imageUrl = new URL(item.image, window.location.href).href;
@@ -248,8 +295,28 @@
         setText("journey-meta", item.meta);
         setText("journey-category", item.categoryLine);
         setText("journey-intro-title", item.headline);
-        setText("journey-description", item.description);
-        setText("journey-plan-title", item.price);
+
+        var descriptionGroup = document.getElementById("journey-description-group");
+        if (descriptionGroup && Array.isArray(item.paragraphs) && item.paragraphs.length) {
+            descriptionGroup.innerHTML = "";
+            item.paragraphs.forEach(function (paragraph) {
+                var p = document.createElement("p");
+                p.className = "journey-description";
+                p.textContent = paragraph;
+                descriptionGroup.appendChild(p);
+            });
+        } else {
+            setText("journey-description", item.description);
+        }
+
+        if (item.highlightsTitle) {
+            setText("journey-highlights-title", item.highlightsTitle);
+        }
+
+        setText("journey-plan-title", item.ctaHeading || item.price);
+        if (item.ctaNote) {
+            setText("journey-plan-note", item.ctaNote);
+        }
         setText("journey-place", item.place);
         setText("journey-length", item.length);
         setText("journey-style", item.style);
@@ -282,14 +349,70 @@
         var list = document.getElementById("journey-highlights");
         item.highlights.forEach(function (highlight) {
             var row = document.createElement("li");
-            row.textContent = highlight;
+            if (highlight && typeof highlight === "object") {
+                var textWrap = document.createElement("span");
+                var strong = document.createElement("strong");
+                strong.textContent = highlight.label + ": ";
+                textWrap.appendChild(strong);
+                textWrap.appendChild(document.createTextNode(highlight.text));
+                row.appendChild(textWrap);
+            } else {
+                row.textContent = highlight;
+            }
             list.appendChild(row);
         });
 
+        var extraSections = document.getElementById("journey-extra-sections");
+        if (extraSections && Array.isArray(item.sections)) {
+            item.sections.forEach(function (sectionData) {
+                var block = document.createElement("section");
+                block.className = "journey-extra-section";
+                var heading = document.createElement("h3");
+                heading.textContent = sectionData.heading;
+                block.appendChild(heading);
+                (sectionData.paragraphs || []).forEach(function (text) {
+                    var p = document.createElement("p");
+                    p.textContent = text;
+                    block.appendChild(p);
+                });
+                extraSections.appendChild(block);
+            });
+        }
+
+        var enquiryHref = "plan-trip.html?journey=" + encodeURIComponent(item.title) +
+            "&destination=" + encodeURIComponent(item.place);
+
+        if (extraSections && item.ctaHeading && item.ctaNote) {
+            var ctaBox = document.createElement("section");
+            ctaBox.className = "journey-extra-section journey-inline-cta";
+            var ctaTitle = document.createElement("h3");
+            ctaTitle.textContent = item.ctaHeading;
+            var ctaDesc = document.createElement("p");
+            ctaDesc.textContent = item.ctaNote;
+            var ctaLink = document.createElement("a");
+            ctaLink.className = "journey-enquiry-button";
+            ctaLink.href = enquiryHref;
+            ctaLink.textContent = (item.ctaLabel || item.ctaHeading).toUpperCase() + " ";
+            var ctaArrow = document.createElement("span");
+            ctaArrow.setAttribute("aria-hidden", "true");
+            ctaArrow.textContent = "↗";
+            ctaLink.appendChild(ctaArrow);
+            ctaBox.appendChild(ctaTitle);
+            ctaBox.appendChild(ctaDesc);
+            ctaBox.appendChild(ctaLink);
+            extraSections.appendChild(ctaBox);
+        }
+
         var enquiry = document.getElementById("journey-enquiry");
         if (enquiry) {
-            enquiry.href = "plan-trip.html?journey=" + encodeURIComponent(item.title) +
-                "&destination=" + encodeURIComponent(item.place);
+            enquiry.href = enquiryHref;
+            if (item.ctaLabel) {
+                enquiry.textContent = item.ctaLabel + " ";
+                var arrow = document.createElement("span");
+                arrow.setAttribute("aria-hidden", "true");
+                arrow.textContent = "↗";
+                enquiry.appendChild(arrow);
+            }
         }
     }
 
