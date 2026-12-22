@@ -125,14 +125,75 @@
             ctaLabel: "PLAN YOUR STARGAZING EXPERIENCE"
         },
         "remote-work": {
-            type: "experience", title: "Remote Work Stays", category: "SLOW LIVING",
+            type: "experience",
+            title: "Remote Work Stays in the Himalayas",
+            seoTitle: "Himalayan Remote Work Stays | 15, 20 & 30 Day Workations",
+            metaDescription: "Work remotely from peaceful Himalayan villages. Discover long stays with local food, mountain surroundings, nature and cultural experiences.",
+            category: "SLOW LIVING",
             image: "images/pexels-prajwalbajracharya-9972988.jpg", imageAlt: "A quiet mountain stay suited to remote work",
             gallery: ["images/pexels-dqnguyen15-31385779.jpg", "images/pexels-hamza-gulzar-54058-17101164.jpg"],
-            meta: "Himalayan village stays · Flexible length", place: "Selected village stays", length: "Flexible", style: "Workdays with room to explore",
+            meta: "Himalayan village stays · 15, 20 or 30 days", place: "Selected village stays", length: "15, 20 or 30 days", style: "Workdays with room to explore",
             price: "Ask for a quote", categoryLine: "REMOTE WORK • SLOW LIVING",
-            headline: "Make space for focused work and mountain air.",
-            description: "Trade the usual workday backdrop for a quieter village rhythm. We help you find a comfortable local stay, then leave room in the day for walks, home-cooked meals and proper breaks between calls.",
-            highlights: ["A locally hosted stay with practical workday essentials", "Flexible days shaped around your schedule", "Nearby trails and local meals for meaningful breaks"]
+            headline: "Change Your Workspace. Keep Your Work Going.",
+            description: "What if your everyday workspace came with mountain views, fresh air and the peaceful rhythm of village life?",
+            paragraphs: [
+                "What if your everyday workspace came with mountain views, fresh air and the peaceful rhythm of village life?",
+                "Live Local Himalaya brings together remote working and meaningful mountain experiences for people who want to spend more time in the Himalayas without putting their professional commitments on hold.",
+                "Instead of rushing through a short holiday, imagine staying in a mountain village for 15, 20 or 30 days while maintaining your regular work schedule."
+            ],
+            highlightsTitle: "What Your Stay Can Include",
+            highlights: [
+                "Comfortable accommodation in selected Himalayan locations.",
+                "A suitable working environment, depending on the property.",
+                "Internet connectivity, subject to location and provider availability.",
+                "Local meals or food arrangements.",
+                "Village walks and cultural experiences.",
+                "Optional trekking, hiking and outdoor activities.",
+                "Opportunities to explore nearby attractions."
+            ],
+            sections: [
+                {
+                    heading: "Choose Your Stay Duration",
+                    paragraphs: [
+                        "15-Day Mountain Stay — Take a refreshing break from your regular surroundings. Settle into village life, maintain your work routine and explore nearby nature.",
+                        "20-Day Mountain Stay — Spend more time discovering the destination, enjoying local culture and exploring the surrounding landscapes.",
+                        "30-Day Himalayan Living Experience — Experience a slower lifestyle with more opportunities to connect with local communities, enjoy regional food and explore the mountains."
+                    ]
+                },
+                {
+                    heading: "Work During the Day, Explore After Hours",
+                    paragraphs: [
+                        "Start your morning with a peaceful walk, complete your working hours and spend your evenings enjoying local food or exploring the surroundings.",
+                        "On weekends or free days, discover nearby trails, villages and cultural experiences."
+                    ]
+                },
+                {
+                    heading: "Who Is This Experience For?",
+                    bullets: [
+                        "Remote employees.",
+                        "Freelancers and consultants.",
+                        "Entrepreneurs and startup founders.",
+                        "Writers, designers and creative professionals.",
+                        "Travellers interested in longer mountain stays."
+                    ]
+                },
+                {
+                    heading: "Important Things to Know",
+                    paragraphs: [
+                        "Internet speed, mobile network coverage, electricity backup and workspace facilities vary by destination and property. Confirm these requirements before booking."
+                    ]
+                },
+                {
+                    heading: "More Than a Workation",
+                    paragraphs: [
+                        "The idea is simple: work without giving up the opportunity to experience a different way of life.",
+                        "Stay longer, connect with local communities and discover the Himalayas beyond a weekend holiday."
+                    ]
+                }
+            ],
+            ctaHeading: "Plan Your Himalayan Workation",
+            ctaNote: "Tell us your preferred destination and stay duration — 15, 20 or 30 days — to explore suitable accommodation and experience options.",
+            ctaLabel: "PLAN YOUR HIMALAYAN WORKATION"
         },
         "tirthan-local-life": {
             type: "experience", title: "Live Like a Local in Tirthan Valley", category: "VILLAGE LIFE • TIRTHAN VALLEY",
@@ -422,6 +483,16 @@
                     p.textContent = text;
                     block.appendChild(p);
                 });
+                if (Array.isArray(sectionData.bullets) && sectionData.bullets.length) {
+                    var ul = document.createElement("ul");
+                    ul.className = "journey-highlights journey-section-bullets";
+                    sectionData.bullets.forEach(function (bullet) {
+                        var li = document.createElement("li");
+                        li.textContent = bullet;
+                        ul.appendChild(li);
+                    });
+                    block.appendChild(ul);
+                }
                 extraSections.appendChild(block);
             });
         }
