@@ -265,14 +265,77 @@
             ctaLabel: "EXPLORE HAR KI DUN VALLEY"
         },
         "spiti-high-himalayas": {
-            type: "experience", title: "Discover Life in the High Himalayas", category: "ADVENTURE • SPITI VALLEY",
-            image: "images/h1.jpg", imageAlt: "High mountain landscape in Spiti Valley",
+            type: "experience",
+            title: "Valley of Flowers – Himalayan Paradise",
+            seoTitle: "Valley of Flowers – Himalayan Paradise | Live Local Himalaya",
+            metaDescription: "Explore the Valley of Flowers in Uttarakhand, a stunning Himalayan paradise filled with colourful alpine flowers, lush meadows, scenic trekking trails and breathtaking mountain views.",
+            category: "NATURE • VALLEY OF FLOWERS",
+            image: "images/h1.jpg", imageAlt: "Valley of Flowers alpine landscape in Uttarakhand",
             gallery: ["images/pexels-sinileunen-5823125.jpg", "images/pexels-simarphotos-23476480.jpg"],
-            meta: "Spiti Valley, Himachal Pradesh · Flexible itinerary", place: "Spiti Valley, Himachal Pradesh", length: "Flexible", style: "Culture, villages and high-altitude views",
-            price: "Ask for a quote", categoryLine: "HIGH HIMALAYAS • CULTURE",
-            headline: "Find the stories in Spiti’s wide-open spaces.",
-            description: "Explore remote villages, ancient monasteries and dramatic landscapes while discovering the unique culture of Spiti. Take the route at a considered pace, with time to meet local people and appreciate the life shaped by this high-altitude region.",
-            highlights: ["Visits to villages and monasteries with local context", "Scenic drives with time for short walks and photo stops", "A flexible pace suited to high-altitude travel"]
+            meta: "Valley of Flowers National Park, Chamoli, Uttarakhand · Flexible itinerary", place: "Chamoli District, Uttarakhand", length: "Flexible", style: "Alpine trek and nature exploration",
+            price: "Ask for a quote", categoryLine: "NATURE • VALLEY OF FLOWERS",
+            headline: "Valley of Flowers – Himalayan Paradise",
+            description: "Explore a breathtaking Himalayan valley filled with colourful alpine flowers, lush green meadows and spectacular mountain landscapes.",
+            paragraphs: [
+                "Explore a breathtaking Himalayan valley filled with colourful alpine flowers, lush green meadows and spectacular mountain landscapes."
+            ],
+            highlightsTitle: "What Makes This Experience Special?",
+            highlights: [
+                { label: "Colourful Alpine Meadows", text: "Discover seasonal wildflowers spread across beautiful green meadows, creating a spectacular natural landscape." },
+                { label: "Scenic Himalayan Views", text: "Enjoy breathtaking views of surrounding mountain peaks, waterfalls, glaciers and flowing streams." },
+                { label: "Nature Photography", text: "Capture the valley's unique flowers, beautiful landscapes, natural streams and stunning mountain scenery." },
+                { label: "Himalayan Trekking", text: "Experience the scenic trekking route from Govindghat through Pulna and Ghangaria towards the Valley of Flowers." },
+                { label: "Rich Biodiversity", text: "Explore a protected Himalayan ecosystem home to diverse alpine plants, flowers and wildlife." }
+            ],
+            sections: [
+                {
+                    heading: "Overview",
+                    paragraphs: [
+                        "Located in the Chamoli district of Uttarakhand, the Valley of Flowers National Park is one of India's most beautiful natural destinations. Surrounded by majestic Himalayan mountains, this UNESCO World Heritage Site is renowned for its seasonal wildflowers, scenic trekking trails and incredible biodiversity.",
+                        "During the monsoon season, the valley transforms into a colourful landscape filled with hundreds of varieties of alpine flowers. Its peaceful surroundings, fresh mountain air and spectacular scenery make it a wonderful destination for nature lovers, trekkers and photographers."
+                    ]
+                },
+                {
+                    heading: "Best Time to Visit",
+                    paragraphs: [
+                        "The Valley of Flowers is generally accessible from June to October, with July to September being the best period to experience its colourful flowering season.",
+                        "July and August are particularly popular for seeing blooming flowers, while September offers a different landscape with changing seasonal colours and beautiful mountain views.",
+                        "The flowering season and trekking conditions vary depending on weather conditions each year."
+                    ]
+                },
+                {
+                    heading: "Location",
+                    paragraphs: [
+                        "Valley of Flowers National Park, Chamoli District, Uttarakhand, India."
+                    ]
+                },
+                {
+                    heading: "Travel Experience",
+                    paragraphs: [
+                        "The journey to the Valley of Flowers is as memorable as the destination itself.",
+                        "Travellers usually begin their journey from Govindghat and continue towards Ghangaria, passing through beautiful mountain villages, forest trails, riverside paths and spectacular Himalayan landscapes.",
+                        "From Ghangaria, a trek leads into the Valley of Flowers, where visitors can explore colourful alpine meadows, seasonal wildflowers and breathtaking natural surroundings.",
+                        "You can also combine this experience with a visit to Hemkund Sahib, a beautiful high-altitude Sikh pilgrimage destination, for a longer Himalayan adventure."
+                    ]
+                },
+                {
+                    heading: "Who Should Visit?",
+                    bullets: [
+                        "Nature and wildlife enthusiasts",
+                        "Trekking and adventure lovers",
+                        "Landscape and nature photographers",
+                        "Mountain explorers",
+                        "Botanical and wildflower enthusiasts",
+                        "Travellers looking for unique Himalayan experiences"
+                    ],
+                    afterParagraphs: [
+                        "Discover the beauty of the Himalayas with Live Local Himalaya and experience one of Uttarakhand's most extraordinary natural wonders."
+                    ]
+                }
+            ],
+            ctaHeading: "Plan Your Valley of Flowers Journey",
+            ctaNote: "Tell us your preferred travel dates, trekking experience and trip duration. Contact Live Local Himalaya to explore suitable travel options and plan your Himalayan adventure.",
+            ctaLabel: "PLAN YOUR VALLEY OF FLOWERS JOURNEY"
         },
         "kinnaur-food-culture": {
             type: "experience", title: "Stories, Food & Traditions of Kinnaur", category: "FOOD & CULTURE • KINNAUR",
