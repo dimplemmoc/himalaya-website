@@ -61,6 +61,15 @@
       excerpt: "Discover the best of the Uttarakhand Himalayas, including trekking, village experiences, scenic valleys, rivers, forests and outdoor adventures.",
       category_label: "ADVENTURE • UTTARAKHAND HIMALAYAS",
       preserve_h1: true
+    },
+    "why-we-started-live-local-himalaya-5241": {
+      h1: "Why We Started Live Local Himalaya: A Love for Mountains and Local Life",
+      title: "Why We Started Live Local Himalaya: A Love for Mountains and Local Life",
+      seo_title: "Our Story | Why We Started Live Local Himalaya",
+      meta_description: "Discover the idea behind Live Local Himalaya and our vision to connect travellers with Uttarakhand's local communities, culture, nature and village experiences.",
+      excerpt: "Discover the idea behind Live Local Himalaya and our vision to connect travellers with Uttarakhand's local communities, culture, nature and village experiences.",
+      category_label: "OUR STORY • LIVE LOCAL HIMALAYA",
+      preserve_h1: true
     }
   };
 
