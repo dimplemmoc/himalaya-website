@@ -68,14 +68,61 @@
             ctaLabel: "PLAN YOUR NATURE EXPERIENCE"
         },
         "stargazing": {
-            type: "experience", title: "Stargazing Nights", category: "NIGHT SKY",
+            type: "experience",
+            title: "Stargazing Nights in the Himalayas",
+            seoTitle: "Stargazing in the Himalayas | Mountain Night Experiences",
+            metaDescription: "Experience peaceful Himalayan nights, beautiful mountain skies and stargazing away from busy city surroundings.",
+            category: "NIGHT SKY",
             image: "images/pexels-rover-mohit-92806349-39065531.jpg", imageAlt: "Night sky above the Himalayas",
             gallery: ["images/pexels-yademidov-36285486.jpg", "images/pexels-urtimud-89-76108288-32261676.jpg"],
             meta: "Himalayan foothills · One evening", place: "Clear-sky mountain locations", length: "One evening", style: "Small-group night experience",
             price: "Ask for a quote", categoryLine: "STARGAZING • SLOW EVENINGS",
-            headline: "A little more sky. A little less hurry.",
-            description: "Step away from bright lights and spend an evening under a clear Himalayan sky. Settle in with a local host, learn to find familiar constellations, and let the quiet of the mountains make room for a different kind of night out.",
-            highlights: ["A dark-sky spot selected around the weather and season", "Simple guidance for finding constellations and enjoying the view", "Warm drinks and a relaxed evening with a local host"]
+            headline: "Discover the Magic of Himalayan Nights",
+            description: "When the sun disappears behind the mountains, the Himalayas reveal a different kind of beauty.",
+            paragraphs: [
+                "When the sun disappears behind the mountains, the Himalayas reveal a different kind of beauty.",
+                "Away from bright city lights, suitable mountain locations can offer beautiful opportunities to observe the night sky. On clear nights, you may see countless stars, familiar constellations and, under favourable conditions, the Milky Way.",
+                "Stargazing is not simply about looking at the stars. It is about enjoying silence, fresh mountain air and the peaceful atmosphere of the mountains."
+            ],
+            highlightsTitle: "What Makes Stargazing Special?",
+            highlights: [
+                { label: "Open Mountain Skies", text: "Enjoy night skies from locations with limited artificial lighting." },
+                { label: "Constellation Watching", text: "Discover familiar star patterns and learn more about the night sky." },
+                { label: "Peaceful Evenings", text: "Spend time outdoors, enjoy conversations and appreciate the quiet surroundings." },
+                { label: "Astrophotography", text: "Capture stars and mountain silhouettes when weather and visibility allow." },
+                { label: "Local Experiences", text: "Combine stargazing with village stays, local food and nature experiences." }
+            ],
+            sections: [
+                {
+                    heading: "A Different Kind of Mountain Experience",
+                    paragraphs: [
+                        "Imagine sitting outdoors with a warm drink, surrounded by mountains, while the stars slowly appear above you.",
+                        "For nature lovers, couples, solo travellers and photography enthusiasts, a peaceful mountain night can become a memorable part of the journey."
+                    ]
+                },
+                {
+                    heading: "Best Conditions for Stargazing",
+                    paragraphs: [
+                        "Clear skies, low cloud cover, limited light pollution and suitable moon conditions improve visibility. The experience depends on the season, weather and location.",
+                        "Stargazing cannot be guaranteed every night."
+                    ]
+                },
+                {
+                    heading: "Enjoy the Night Responsibly",
+                    paragraphs: [
+                        "Choose safe observation locations, carry warm clothing, avoid unnecessary lighting and respect the peace of local communities."
+                    ]
+                },
+                {
+                    heading: "Look Beyond the Mountains",
+                    paragraphs: [
+                        "Discover the quieter side of Himalayan travel with Live Local Himalaya."
+                    ]
+                }
+            ],
+            ctaHeading: "Plan Your Stargazing Experience",
+            ctaNote: "Contact us to explore suitable locations and mountain stays.",
+            ctaLabel: "PLAN YOUR STARGAZING EXPERIENCE"
         },
         "remote-work": {
             type: "experience", title: "Remote Work Stays", category: "SLOW LIVING",
