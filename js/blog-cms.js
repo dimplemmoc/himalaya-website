@@ -52,6 +52,15 @@
       excerpt: "Discover traditional food of Uttarakhand, including Kumaoni and Garhwali dishes, local ingredients, mountain recipes and Pahadi food culture.",
       category_label: "FOOD • PAHADI CUISINE",
       preserve_h1: true
+    },
+    "himalaya-8154": {
+      h1: "Explore the Himalayas of Uttarakhand: A Journey Through Nature and Adventure",
+      title: "Explore the Himalayas of Uttarakhand: A Journey Through Nature and Adventure",
+      seo_title: "Explore Uttarakhand Himalayas | Trekking, Nature & Adventure",
+      meta_description: "Discover the best of the Uttarakhand Himalayas, including trekking, village experiences, scenic valleys, rivers, forests and outdoor adventures.",
+      excerpt: "Discover the best of the Uttarakhand Himalayas, including trekking, village experiences, scenic valleys, rivers, forests and outdoor adventures.",
+      category_label: "ADVENTURE • UTTARAKHAND HIMALAYAS",
+      preserve_h1: true
     }
   };
 

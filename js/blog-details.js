@@ -145,6 +145,77 @@
         "<p>At Live Local Himalaya, we believe local food is an important part of understanding mountain culture.</p>" +
         "<p>Explore Uttarakhand through its traditional recipes, local communities and authentic food experiences.</p>" +
         "<p><strong>Plan a village stay and discover the traditional flavours of Uttarakhand.</strong></p>"
+    },
+    "himalaya-8154": {
+      slug: "himalaya-8154",
+      preserve_h1: true,
+      exact_seo_title: true,
+      h1: "Explore the Himalayas of Uttarakhand: A Journey Through Nature and Adventure",
+      title: "Explore the Himalayas of Uttarakhand: A Journey Through Nature and Adventure",
+      seo_title: "Explore Uttarakhand Himalayas | Trekking, Nature & Adventure",
+      meta_description: "Discover the best of the Uttarakhand Himalayas, including trekking, village experiences, scenic valleys, rivers, forests and outdoor adventures.",
+      category_label: "ADVENTURE • UTTARAKHAND HIMALAYAS",
+      place: "Uttarakhand Himalayas",
+      length: "Flexible",
+      style: "Trekking, nature and adventure",
+      headline: "Explore the Himalayas of Uttarakhand: A Journey Through Nature and Adventure",
+      description: "If you love mountains, fresh air, beautiful landscapes and outdoor adventures, Uttarakhand is a destination worth exploring.",
+      highlights: [
+        "<strong>Rishikesh:</strong> Popular for the Ganga, yoga, rafting and adventure activities.",
+        "<strong>Auli:</strong> Known for its mountain views, winter landscapes and skiing opportunities.",
+        "<strong>Chopta:</strong> A peaceful destination surrounded by forests and mountain scenery.",
+        "<strong>Valley of Flowers:</strong> Famous for seasonal alpine flowers and high-altitude landscapes.",
+        "<strong>Har Ki Dun:</strong> A beautiful valley known for trekking and traditional mountain villages.",
+        "<strong>Munsiyari:</strong> Offers impressive views of the Panchachuli mountain range."
+      ],
+      content_html:
+        "<p>Located in the Indian Himalayan region, Uttarakhand offers a variety of experiences for different kinds of travellers.</p>" +
+        "<p>Whether you enjoy trekking through mountain trails, exploring peaceful villages, discovering local traditions or simply spending time surrounded by nature, the state has something special to offer.</p>" +
+        "<h3>Discover Beautiful Himalayan Destinations</h3>" +
+        "<p>Uttarakhand has many destinations known for their natural beauty and cultural importance.</p>" +
+        "<ul>" +
+          "<li><strong>Rishikesh:</strong> Popular for the Ganga, yoga, rafting and adventure activities.</li>" +
+          "<li><strong>Auli:</strong> Known for its mountain views, winter landscapes and skiing opportunities.</li>" +
+          "<li><strong>Chopta:</strong> A peaceful destination surrounded by forests and mountain scenery.</li>" +
+          "<li><strong>Valley of Flowers:</strong> Famous for seasonal alpine flowers and high-altitude landscapes.</li>" +
+          "<li><strong>Har Ki Dun:</strong> A beautiful valley known for trekking and traditional mountain villages.</li>" +
+          "<li><strong>Munsiyari:</strong> Offers impressive views of the Panchachuli mountain range.</li>" +
+        "</ul>" +
+        "<p>Each destination offers a different way to experience the Himalayas.</p>" +
+        "<h3>Adventure Activities in Uttarakhand</h3>" +
+        "<p>The region is popular among travellers who enjoy outdoor activities.</p>" +
+        "<p>Depending on the destination and season, you can explore:</p>" +
+        "<ul>" +
+          "<li>Trekking and hiking.</li>" +
+          "<li>River rafting.</li>" +
+          "<li>Camping.</li>" +
+          "<li>Rock climbing.</li>" +
+          "<li>Paragliding at suitable locations.</li>" +
+          "<li>Nature walks and birdwatching.</li>" +
+          "<li>Mountain photography.</li>" +
+        "</ul>" +
+        "<p>Always choose authorised operators and check weather, safety requirements and local permissions before participating.</p>" +
+        "<h3>Experience the Local Side of the Mountains</h3>" +
+        "<p>A Himalayan journey does not have to be limited to famous tourist spots.</p>" +
+        "<p>Traditional villages offer opportunities to experience local lifestyles, regional food, agricultural practices and cultural traditions.</p>" +
+        "<p>You can explore village paths, meet local residents, discover traditional architecture and enjoy the slower rhythm of mountain life.</p>" +
+        "<h3>When Should You Visit?</h3>" +
+        "<p>Uttarakhand offers different experiences throughout the year.</p>" +
+        "<ul>" +
+          "<li><strong>Spring:</strong> Pleasant weather and seasonal flowers in many regions.</li>" +
+          "<li><strong>Summer:</strong> Suitable for exploring many mountain destinations and trekking routes.</li>" +
+          "<li><strong>Monsoon:</strong> Lush green landscapes, but heavy rainfall and landslides can affect travel.</li>" +
+          "<li><strong>Autumn:</strong> Often offers clear mountain views and favourable conditions in many areas.</li>" +
+          "<li><strong>Winter:</strong> Snow experiences in selected destinations, depending on weather and accessibility.</li>" +
+        "</ul>" +
+        "<p>Always check current conditions before travelling.</p>" +
+        "<h3>Travel Responsibly in the Himalayas</h3>" +
+        "<p>Mountain environments are sensitive. Respect local traditions, avoid plastic waste, follow trekking guidelines and support local businesses wherever possible.</p>" +
+        "<p>Responsible travel helps protect the landscapes and communities that make Uttarakhand special.</p>" +
+        "<h3>Your Himalayan Journey Starts Here</h3>" +
+        "<p>At Live Local Himalaya, we want to help travellers discover Uttarakhand through nature, adventure, local culture and meaningful experiences.</p>" +
+        "<p>Whether you are planning a short mountain escape or a longer village stay, there is always something new to discover.</p>" +
+        "<p><strong>Start planning your Uttarakhand Himalayan journey with Live Local Himalaya.</strong></p>"
     }
   };
 
