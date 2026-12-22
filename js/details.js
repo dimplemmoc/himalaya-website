@@ -196,14 +196,73 @@
             ctaLabel: "PLAN YOUR HIMALAYAN WORKATION"
         },
         "tirthan-local-life": {
-            type: "experience", title: "Live Like a Local in Tirthan Valley", category: "VILLAGE LIFE • TIRTHAN VALLEY",
-            image: "images/t1.jpg", imageAlt: "Tirthan Valley in Himachal Pradesh",
+            type: "experience",
+            title: "Har Ki Dun – Traditional Himalayan Village Life",
+            seoTitle: "Har Ki Dun – Traditional Himalayan Village Life | Live Local Himalaya",
+            metaDescription: "Discover Har Ki Dun Valley in Uttarakhand, explore traditional Himalayan villages, scenic mountain trails, local Garhwali culture and authentic village life.",
+            category: "VILLAGE LIFE • HAR KI DUN VALLEY",
+            image: "images/t1.jpg", imageAlt: "Traditional Himalayan village life in Har Ki Dun Valley, Uttarakhand",
             gallery: ["images/pexels-dxaxoxfz-16153351.jpg", "images/pexels-deekshyant-134459764-10778690.jpg"],
-            meta: "Tirthan Valley, Himachal Pradesh · Flexible itinerary", place: "Tirthan Valley, Himachal Pradesh", length: "Flexible", style: "Village stays and local walks",
-            price: "Ask for a quote", categoryLine: "VILLAGE LIFE • LOCAL HOSTS",
-            headline: "Meet the valley beyond the view.",
-            description: "Slow down, stay with local families, walk through mountain villages and discover the peaceful rhythm of life in Tirthan. Share a meal, follow a village path and get to know the people who make this valley feel special.",
-            highlights: ["Time with local families and community hosts", "Easy village walks through the Tirthan landscape", "Regional meals and everyday stories from the valley"]
+            meta: "Har Ki Dun Valley, Uttarkashi, Uttarakhand · Flexible itinerary", place: "Har Ki Dun Valley, Uttarkashi, Uttarakhand", length: "Flexible", style: "Village stays and local trails",
+            price: "Ask for a quote", categoryLine: "VILLAGE LIFE • HAR KI DUN VALLEY",
+            headline: "Experience Har Ki Dun Beyond the Tourist Trail",
+            description: "Har Ki Dun, nestled in the Garhwal Himalayas of Uttarkashi district, Uttarakhand, is a beautiful valley known for its spectacular mountain scenery, dense forests, alpine meadows and traditional Himalayan villages.",
+            paragraphs: [
+                "Har Ki Dun, nestled in the Garhwal Himalayas of Uttarkashi district, Uttarakhand, is a beautiful valley known for its spectacular mountain scenery, dense forests, alpine meadows and traditional Himalayan villages.",
+                "Surrounded by majestic snow-covered peaks, this peaceful valley offers a glimpse into the traditional lifestyle and cultural heritage of the Himalayan region. Nearby settlements such as Osla and Seema showcase distinctive wooden architecture, local customs and the warmth of mountain communities.",
+                "Beyond its natural beauty, Har Ki Dun offers travellers an opportunity to connect with local culture, explore remote mountain villages and experience the simpler rhythm of Himalayan life."
+            ],
+            highlightsTitle: "What Makes This Experience Special?",
+            highlights: [
+                { label: "Traditional Himalayan Villages", text: "Explore villages like Osla and Seema, known for their traditional wooden houses and distinctive mountain architecture." },
+                { label: "Local Culture and Traditions", text: "Discover Garhwali customs, traditional practices, local stories and the cultural heritage of Himalayan communities." },
+                { label: "Authentic Local Food", text: "Experience regional Garhwali cuisine and enjoy the warmth of traditional mountain hospitality." },
+                { label: "Scenic Himalayan Trails", text: "Walk through beautiful forests, riverside paths, alpine meadows and breathtaking mountain landscapes." },
+                { label: "Village Life Experience", text: "Get a glimpse of everyday life in remote Himalayan communities and understand their connection with nature." },
+                { label: "Mountain Photography", text: "Capture traditional homes, scenic valleys, flowing rivers and spectacular Himalayan peaks." }
+            ],
+            sections: [
+                {
+                    heading: "Best Time to Visit",
+                    paragraphs: [
+                        "Har Ki Dun is generally visited from April to June and September to November.",
+                        "Spring and summer bring pleasant trekking conditions, lush greenery and beautiful mountain scenery. Autumn offers clearer mountain views, peaceful surroundings and comfortable trekking weather.",
+                        "Winter brings snowfall and more challenging trekking conditions, making it suitable for travellers prepared for winter mountain adventures."
+                    ]
+                },
+                {
+                    heading: "Location",
+                    paragraphs: [
+                        "Har Ki Dun Valley, Uttarkashi District, Uttarakhand, India."
+                    ]
+                },
+                {
+                    heading: "Travel Experience",
+                    paragraphs: [
+                        "The journey to Har Ki Dun begins from Sankri village, a beautiful mountain settlement that serves as the starting point for the trek.",
+                        "As travellers follow the trail, they pass through dense forests, wooden bridges, riverside paths and picturesque mountain villages. The route also offers opportunities to explore traditional settlements such as Osla and Seema.",
+                        "Along the way, visitors can experience local architecture, regional food, mountain landscapes and the everyday lifestyle of Himalayan communities.",
+                        "Depending on the itinerary, travellers can enjoy village stays, local meals, guided trekking and cultural interactions."
+                    ]
+                },
+                {
+                    heading: "Who Should Visit?",
+                    bullets: [
+                        "Travellers interested in local culture and traditions",
+                        "Trekking and hiking enthusiasts",
+                        "Nature and mountain lovers",
+                        "Landscape and village photographers",
+                        "People seeking peaceful Himalayan experiences",
+                        "Travellers interested in authentic village lifestyles"
+                    ],
+                    afterParagraphs: [
+                        "Discover the Himalayas beyond popular tourist destinations with Live Local Himalaya. Connect with local communities, explore traditional villages and experience the natural beauty and cultural richness of Uttarakhand."
+                    ]
+                }
+            ],
+            ctaHeading: "Explore Har Ki Dun Valley",
+            ctaNote: "Contact Live Local Himalaya to plan your Himalayan trek, village experience or customised journey through the beautiful valleys of Uttarakhand.",
+            ctaLabel: "EXPLORE HAR KI DUN VALLEY"
         },
         "spiti-high-himalayas": {
             type: "experience", title: "Discover Life in the High Himalayas", category: "ADVENTURE • SPITI VALLEY",
@@ -493,6 +552,11 @@
                     });
                     block.appendChild(ul);
                 }
+                (sectionData.afterParagraphs || []).forEach(function (text) {
+                    var ap = document.createElement("p");
+                    ap.textContent = text;
+                    block.appendChild(ap);
+                });
                 extraSections.appendChild(block);
             });
         }
