@@ -15,6 +15,71 @@
     if (el) el.textContent = value || "";
   }
 
+  var BLOG_OVERRIDES = {
+    "himalayas-himalaya-parvat-8438": {
+      slug: "himalayas-himalaya-parvat-8438",
+      preserve_h1: true,
+      exact_seo_title: true,
+      h1: "The Himalayas: Discover the Majestic Mountains of Uttarakhand",
+      title: "The Himalayas: Discover the Majestic Mountains of Uttarakhand",
+      seo_title: "The Himalayas of Uttarakhand | Mountains, Nature & Culture",
+      meta_description: "Explore the beauty of the Himalayas in Uttarakhand, from snow-covered peaks and green valleys to mountain villages, forests and local culture.",
+      category_label: "MOUNTAINS • NATURE & CULTURE",
+      place: "Uttarakhand Himalayas",
+      length: "Flexible",
+      style: "Nature, villages and culture",
+      headline: "The Himalayas: Discover the Majestic Mountains of Uttarakhand",
+      description: "The Himalayas are among the world's most remarkable mountain ranges, stretching across several countries and offering an extraordinary variety of landscapes, cultures and natural environments.",
+      highlights: [
+        "<strong>Nanda Devi Region:</strong> Known for its magnificent mountain scenery and protected natural landscapes.",
+        "<strong>Valley of Flowers:</strong> A beautiful high-altitude valley famous for its seasonal alpine flowers.",
+        "<strong>Har Ki Dun Valley:</strong> Known for traditional villages, mountain views and trekking routes.",
+        "<strong>Kedarnath Region:</strong> Famous for its Himalayan setting and spiritual significance.",
+        "<strong>Chopta:</strong> A scenic mountain destination surrounded by forests and impressive peaks."
+      ],
+      content_html:
+        "<p>In India, Uttarakhand is one of the most beautiful regions of the Himalayas. Known as Devbhoomi, the state is home to snow-covered peaks, green valleys, ancient temples, flowing rivers, dense forests and traditional mountain villages.</p>" +
+        "<p>But the Himalayas are more than beautiful landscapes. They are also home to communities whose lifestyles, traditions and livelihoods are deeply connected with the mountains.</p>" +
+        "<h3>The Natural Beauty of Uttarakhand</h3>" +
+        "<p>Uttarakhand offers a remarkable variety of mountain landscapes.</p>" +
+        "<p>From the green forests of the lower Himalayas to the dramatic high-altitude peaks, every region has its own character.</p>" +
+        "<p>Some of the natural highlights include:</p>" +
+        "<ul>" +
+          "<li><strong>Nanda Devi Region:</strong> Known for its magnificent mountain scenery and protected natural landscapes.</li>" +
+          "<li><strong>Valley of Flowers:</strong> A beautiful high-altitude valley famous for its seasonal alpine flowers.</li>" +
+          "<li><strong>Har Ki Dun Valley:</strong> Known for traditional villages, mountain views and trekking routes.</li>" +
+          "<li><strong>Kedarnath Region:</strong> Famous for its Himalayan setting and spiritual significance.</li>" +
+          "<li><strong>Chopta:</strong> A scenic mountain destination surrounded by forests and impressive peaks.</li>" +
+        "</ul>" +
+        "<h3>Rivers, Forests and Wildlife</h3>" +
+        "<p>The Himalayan environment plays an important role in the natural life of Uttarakhand.</p>" +
+        "<p>Rivers such as the Ganga, Yamuna, Alaknanda and Bhagirathi flow through the state and support communities, agriculture and ecosystems.</p>" +
+        "<p>The region's forests include oak, pine, deodar and other native vegetation. They also provide habitats for diverse wildlife and bird species.</p>" +
+        "<h3>Mountain Villages and Local Culture</h3>" +
+        "<p>Beyond popular tourist destinations, Uttarakhand has many traditional villages where everyday life reflects a close relationship with nature.</p>" +
+        "<p>Terraced farming, traditional houses, local festivals, regional food and community traditions are important parts of mountain culture.</p>" +
+        "<p>Visiting these villages gives travellers an opportunity to understand the Himalayas beyond sightseeing.</p>" +
+        "<h3>The Best Way to Experience the Himalayas</h3>" +
+        "<p>There are many ways to explore Uttarakhand's mountains:</p>" +
+        "<ul>" +
+          "<li>Trekking and hiking through mountain trails.</li>" +
+          "<li>Exploring traditional Himalayan villages.</li>" +
+          "<li>Enjoying nature walks and forest experiences.</li>" +
+          "<li>Discovering local food and cultural traditions.</li>" +
+          "<li>Staying in peaceful mountain homestays.</li>" +
+          "<li>Experiencing stargazing and outdoor adventures.</li>" +
+        "</ul>" +
+        "<p>Choose activities according to the season, weather, fitness level and local conditions.</p>" +
+        "<h3>Protecting the Himalayan Environment</h3>" +
+        "<p>The mountains are beautiful but also environmentally sensitive.</p>" +
+        "<p>Responsible travellers should avoid littering, respect wildlife, follow local guidelines and support local communities.</p>" +
+        "<h3>Experience the Himalayas with Live Local Himalaya</h3>" +
+        "<p>At Live Local Himalaya, we believe the best way to experience the mountains is to connect with their landscapes, people and traditions.</p>" +
+        "<p>Discover Uttarakhand through local experiences, village stays, nature walks and meaningful journeys.</p>" +
+        "<p><strong>Explore Uttarakhand with Live Local Himalaya and experience the mountains beyond ordinary tourism.</strong></p>"
+    }
+  };
+
   function getCuratedPost(slug) {
     if (!window.LLH_DEFAULT_BLOGS || !Array.isArray(window.LLH_DEFAULT_BLOGS)) return null;
     var cleanSlug = String(slug || "").toLowerCase().trim();
@@ -79,7 +144,7 @@
                            .replace(/\bHIMALAYAS?\b/gi, "LOCAL");
     }
     var seoTitle = post.seo_title || mainTitle;
-    document.title = seoTitle + " | Live Local Himalaya";
+    document.title = post.exact_seo_title ? seoTitle : (seoTitle + " | Live Local Himalaya");
 
     // 1. FIRST: H1 in Hero section
     setText("article-h1", mainTitle);
@@ -207,6 +272,21 @@
     // Default to 'stay-in-local-villages' if completely empty
     if (!slug) {
       slug = "stay-in-local-villages";
+    }
+
+    // 0. Check explicit blog overrides (preserve Supabase featured image if available)
+    var overrideKey = String(slug || "").toLowerCase().trim();
+    if (BLOG_OVERRIDES[overrideKey]) {
+      var overridePost = BLOG_OVERRIDES[overrideKey];
+      var merged = Object.assign({}, overridePost);
+      try {
+        var existingSb = await getSupabasePost(slug);
+        if (existingSb && existingSb.featured_image_url) {
+          merged.featured_image_url = existingSb.featured_image_url;
+        }
+      } catch (e) {}
+      renderPost(merged);
+      return;
     }
 
     // 1. Try curated local dataset
