@@ -34,7 +34,23 @@
   var allLoadedPosts = [];
   var currentActiveCategory = "ALL";
 
+  var BLOG_CARD_OVERRIDES = {
+    "himalayas-himalaya-parvat-8438": {
+      h1: "The Himalayas: Discover the Majestic Mountains of Uttarakhand",
+      title: "The Himalayas: Discover the Majestic Mountains of Uttarakhand",
+      seo_title: "The Himalayas of Uttarakhand | Mountains, Nature & Culture",
+      meta_description: "Explore the beauty of the Himalayas in Uttarakhand, from snow-covered peaks and green valleys to mountain villages, forests and local culture.",
+      excerpt: "Explore the beauty of the Himalayas in Uttarakhand, from snow-covered peaks and green valleys to mountain villages, forests and local culture.",
+      category_label: "MOUNTAINS • NATURE & CULTURE",
+      preserve_h1: true
+    }
+  };
+
   function renderCard(post) {
+    var rawSlug = String((post && post.slug) || "").toLowerCase().trim();
+    if (BLOG_CARD_OVERRIDES[rawSlug]) {
+      post = Object.assign({}, post, BLOG_CARD_OVERRIDES[rawSlug]);
+    }
     var title = post.h1 || post.title || "Local Story";
     if (typeof title === "string" && !post.preserve_h1) {
       title = title.replace(/\bHIMALAYA\s+FOOD\b/gi, "LOCAL FOOD")
