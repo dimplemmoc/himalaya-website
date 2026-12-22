@@ -204,7 +204,7 @@
     if (Array.isArray(rawHighlights) && rawHighlights.length > 0) {
       if (highlightsList) {
         highlightsList.innerHTML = rawHighlights.map(function (item) {
-          return "<li>" + item + "</li>";
+          return "<li><span>" + item + "</span></li>";
         }).join("");
       }
       if (highlightsSection) highlightsSection.hidden = false;
