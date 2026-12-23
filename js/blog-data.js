@@ -230,6 +230,7 @@
       slug: "beyond-the-tourist-trail-kumaon",
       h1: "Beyond the Tourist Trail: Discover the Real Life of Kumaon's Villages",
       preserve_h1: true,
+      exact_seo_title: true,
       seo_title: "Kumaon Village Life | Explore Local Culture & Traditions",
       meta_description: "Discover Kumaon's traditional villages, local food, mountain culture, nature trails and everyday life in the beautiful region of Uttarakhand.",
       headline: "Beyond the Tourist Trail: Discover the Real Life of Kumaon's Villages",
