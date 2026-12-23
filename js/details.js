@@ -358,34 +358,34 @@
             highlights: ["A relaxed walk through a living mountain village", "Stories and everyday insights from a local host", "Time to pause, enjoy a local meal and take in the landscape"]
         },
         "mountain-family-homestay": {
-            type: "stay", title: "The Mountain Family Homestay", category: "HOMESTAY • TIRTHAN VALLEY",
-            image: "images/pexels-dxaxoxfz-16153351.jpg", imageAlt: "A welcoming homestay in Tirthan Valley",
+            type: "stay", title: "Pahadi Family Homestay", category: "HOMESTAY • UTTARAKHAND",
+            image: "images/pexels-dxaxoxfz-16153351.jpg", imageAlt: "A welcoming Pahadi family homestay in Uttarakhand",
             gallery: ["images/pexels-llizzk-18276996.jpg", "images/pexels-dqnguyen15-31385779.jpg"],
-            meta: "Tirthan Valley, Himachal Pradesh · From ₹1,800 / night", place: "Tirthan Valley, Himachal Pradesh", length: "From ₹1,800 / night", style: "Family-run homestay",
+            meta: "Uttarakhand · From ₹1,800 / night", place: "Uttarakhand", length: "From ₹1,800 / night", style: "Family-run homestay",
             price: "₹1,800 / night", categoryLine: "A LOCAL STAY • HOMEMADE FOOD",
-            headline: "Wake up to forest views and a family welcome.",
-            description: "Wake up to forest views, homemade Himalayan food and the warmth of a local mountain family. This simple, welcoming stay gives you a comfortable base for exploring Tirthan at your own pace.",
-            highlights: ["A warm family welcome in the Tirthan Valley", "Homemade meals inspired by local ingredients", "Forest views and a restful base for nearby walks"]
+            headline: "Wake up to forest views and a Pahadi family welcome.",
+            description: "Wake up to forest views, homemade Pahadi food and the warmth of a local mountain family in Uttarakhand. This simple, welcoming stay gives you a comfortable base for exploring village trails and mountain life at your own pace.",
+            highlights: ["A warm welcome from a local Pahadi family in Uttarakhand", "Home-cooked regional meals inspired by local ingredients", "Forest views and a restful base for nearby village walks"]
         },
         "spiti-valley-cabin": {
-            type: "stay", title: "A Quiet Cabin Above the Valley", category: "MOUNTAIN CABIN • SPITI",
-            image: "images/pexels-sinileunen-5823125.jpg", imageAlt: "Mountain cabin in Spiti Valley",
+            type: "stay", title: "Auli Mountain Cabin", category: "MOUNTAIN CABIN • AULI",
+            image: "images/pexels-sinileunen-5823125.jpg", imageAlt: "Mountain cabin in Auli, Uttarakhand",
             gallery: ["images/h1.jpg", "images/pexels-simarphotos-23476480.jpg"],
-            meta: "Spiti Valley, Himachal Pradesh · From ₹2,400 / night", place: "Spiti Valley, Himachal Pradesh", length: "From ₹2,400 / night", style: "Quiet mountain cabin",
-            price: "₹2,400 / night", categoryLine: "A QUIET BASE • MOUNTAIN CABIN",
-            headline: "Space, stillness and a wide-open valley.",
-            description: "A peaceful mountain stay surrounded by dramatic landscapes, clear skies and the silence of Spiti. Return from the day’s drive to a warm, comfortable cabin and a slower evening under the high-desert sky.",
-            highlights: ["A quiet cabin with open mountain views", "A comfortable base for exploring nearby villages", "Clear evening skies and room to slow down"]
+            meta: "Auli, Uttarakhand · From ₹2,400 / night", place: "Auli, Uttarakhand", length: "From ₹2,400 / night", style: "Quiet mountain cabin",
+            price: "₹2,400 / night", categoryLine: "A QUIET BASE • AULI, UTTARAKHAND",
+            headline: "Space, stillness and panoramic Himalayan views.",
+            description: "A peaceful mountain cabin surrounded by dramatic Himalayan peaks, crisp mountain air and the quiet charm of Auli, Uttarakhand. Return from your day outdoors to a warm, comfortable stay and calm evenings under clear mountain skies.",
+            highlights: ["A quiet mountain cabin with open Himalayan views in Auli", "A comfortable base for exploring nearby trails and villages", "Clear evening skies and room to slow down in Uttarakhand"]
         },
         "kinnaur-orchard-stay": {
-            type: "stay", title: "Stay Among the Apple Orchards", category: "VILLAGE STAY • KINNAUR",
-            image: "images/pexels-zen-chung-5528993.jpg", imageAlt: "Orchard stay in Kinnaur",
+            type: "stay", title: "Mukteshwar Orchard Stay", category: "VILLAGE STAY • MUKTESHWAR",
+            image: "images/pexels-zen-chung-5528993.jpg", imageAlt: "Orchard stay in Mukteshwar, Uttarakhand",
             gallery: ["images/k1.jpg", "images/pexels-kolkatarchobiwala-37151443.jpg"],
-            meta: "Kinnaur, Himachal Pradesh · From ₹2,000 / night", place: "Kinnaur, Himachal Pradesh", length: "From ₹2,000 / night", style: "Village orchard stay",
-            price: "₹2,000 / night", categoryLine: "SEASONAL ORCHARDS • VILLAGE LIFE",
-            headline: "A slower stay beneath the orchard trees.",
-            description: "Experience slow village life surrounded by apple orchards, mountain views and local traditions. Spend your days close to the landscape, enjoy a welcoming local stay and let the village rhythm set the pace.",
-            highlights: ["A village setting among Kinnaur’s apple orchards", "Local hosts and a slower daily rhythm", "Mountain views and seasonal regional food"]
+            meta: "Mukteshwar, Uttarakhand · From ₹2,000 / night", place: "Mukteshwar, Uttarakhand", length: "From ₹2,000 / night", style: "Village orchard stay",
+            price: "₹2,000 / night", categoryLine: "SEASONAL ORCHARDS • MUKTESHWAR",
+            headline: "A slower stay beneath the orchard trees of Mukteshwar.",
+            description: "Experience slow village life surrounded by fruit orchards, mountain views and local Kumaoni traditions in Mukteshwar, Uttarakhand. Spend your days close to the landscape, enjoy a welcoming local stay and let the village rhythm set the pace.",
+            highlights: ["A village setting among Mukteshwar’s seasonal orchards", "Local Kumaoni hosts and a slower daily rhythm", "Mountain views and home-cooked regional food"]
         },
         "uttarakhand-forest-retreat": {
             type: "stay", title: "A Slow Stay in the Forest", category: "FOREST RETREAT • UTTARAKHAND",
@@ -448,24 +448,24 @@
             highlights: ["A seven-day itinerary planned around the pilgrimage route", "Comfortable stays and local support along the way", "Cultural context and considered travel between destinations"]
         },
         "tirthan-slow-escape": {
-            type: "package", title: "The Tirthan Slow Escape", category: "FOREST WALKS • LOCAL FOOD • VILLAGE LIFE",
-            image: "images/pexels-beladiya-nikunj-742323377-37916083.jpg", imageAlt: "Tirthan Valley landscape",
+            type: "package", title: "Kumaon Slow Escape", category: "FOREST WALKS • LOCAL FOOD • VILLAGE LIFE",
+            image: "images/pexels-beladiya-nikunj-742323377-37916083.jpg", imageAlt: "Kumaon landscape in Uttarakhand",
             gallery: ["images/pexels-dqnguyen15-31385779.jpg", "images/pexels-hson-27582052.jpg"],
-            meta: "Tirthan Valley, Himachal Pradesh · 3 days / 2 nights", place: "Tirthan Valley, Himachal Pradesh", length: "3 days / 2 nights", style: "Forest walks and local village life",
+            meta: "Kumaon, Uttarakhand · 3 days / 2 nights", place: "Kumaon, Uttarakhand", length: "3 days / 2 nights", style: "Forest walks and Kumaoni village life",
             price: "₹8,999 / person", categoryLine: "THREE DAYS • TWO NIGHTS",
-            headline: "Let the river, forest and village set your rhythm.",
-            description: "Spend three days in the heart of Tirthan Valley with forest walks, local food, riverside evenings and authentic village life. This short escape is designed to feel spacious, with enough time to enjoy each part of the valley.",
-            highlights: ["Forest walks and riverside time in Tirthan Valley", "Local food and two nights in a considered stay", "A relaxed introduction to the valley’s village life"]
+            headline: "Let the forests, trails and villages of Kumaon set your rhythm.",
+            description: "Spend three unhurried days in Kumaon, Uttarakhand with forest walks, traditional Kumaoni food, peaceful mountain evenings and authentic village life. This short escape is designed to feel spacious, with time to connect with local hosts and landscapes.",
+            highlights: ["Forest walks and scenic mountain views in Kumaon", "Traditional Kumaoni food and two nights in a local stay", "A relaxed introduction to Uttarakhand’s village life"]
         },
         "spiti-land-of-spiti": {
-            type: "package", title: "Into the Land of Spiti", category: "MONASTERIES • REMOTE VILLAGES • HIGH HIMALAYAS",
-            image: "images/pexels-simarphotos-23476480.jpg", imageAlt: "Spiti Valley mountain landscape",
+            type: "package", title: "Har Ki Dun Himalayan Escape", category: "TRADITIONAL VILLAGES • ALPINE VALLEYS • GARHWAL",
+            image: "images/pexels-simarphotos-23476480.jpg", imageAlt: "Har Ki Dun Himalayan landscape in Uttarakhand",
             gallery: ["images/h1.jpg", "images/pexels-sinileunen-5823125.jpg"],
-            meta: "Spiti Valley, Himachal Pradesh · 5 days / 4 nights", place: "Spiti Valley, Himachal Pradesh", length: "5 days / 4 nights", style: "High-altitude culture and landscapes",
+            meta: "Har Ki Dun, Uttarkashi, Uttarakhand · 5 days / 4 nights", place: "Har Ki Dun, Uttarakhand", length: "5 days / 4 nights", style: "High-altitude villages and mountain trails",
             price: "₹15,999 / person", categoryLine: "FIVE DAYS • FOUR NIGHTS",
-            headline: "Discover the quiet scale of Spiti.",
-            description: "Explore ancient monasteries, remote villages and high-altitude landscapes while learning about the unique culture of Spiti Valley. The route balances memorable places with time to travel thoughtfully through the region.",
-            highlights: ["Monasteries and remote villages across Spiti", "High-altitude scenery with planned time to acclimatize", "Four nights on a considered five-day route"]
+            headline: "Discover the timeless valley of Har Ki Dun.",
+            description: "Explore traditional Garhwali villages like Osla and Seema, dense mountain forests and breathtaking alpine landscapes of Har Ki Dun in Uttarakhand. The route balances scenic trekking with time to experience local culture and warm mountain hospitality.",
+            highlights: ["Traditional wooden villages and alpine valleys of Har Ki Dun", "Scenic trails starting from Sankri with local guidance", "Four nights on a considered five-day Uttarakhand journey"]
         }
     };
 
