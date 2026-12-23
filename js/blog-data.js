@@ -373,6 +373,7 @@
       slug: "discover-life-in-high-himalayas-uttarakhand",
       h1: "Discover Life in the High Himalayas of Uttarakhand",
       preserve_h1: true,
+      exact_seo_title: true,
       seo_title: "High Himalayan Life in Uttarakhand | Villages & Culture",
       meta_description: "Explore the high Himalayan regions of Uttarakhand, traditional mountain villages, local culture, seasonal lifestyles and breathtaking landscapes.",
       headline: "Discover Life in the High Himalayas of Uttarakhand",
