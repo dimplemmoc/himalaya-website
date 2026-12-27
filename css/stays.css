@@ -999,54 +999,60 @@
     text-align: center;
     color: white;
 
-    padding: 30px;
+    width: 100%;
+    max-width: 960px;
+    padding: 40px 24px;
 }
 
 
 .stays-tag {
-    margin: 0 0 25px;
+    margin: 0 0 18px;
 
     font-family: "DM Sans", sans-serif;
 
-    font-size: 16px;
+    font-size: 13px;
     font-weight: 700;
 
-    letter-spacing: 4px;
+    letter-spacing: 3.5px;
     text-transform: uppercase;
 
     color: #e8d9a5;
+    text-shadow: 0 2px 12px rgba(10, 35, 28, 0.55);
 }
 
 
 .stays-content h1 {
-    margin: 0;
+    margin: 0 auto;
+    max-width: 900px;
 
     font-family: "Playfair Display", serif;
 
-    font-size: clamp(70px, 10vw, 150px);
+    font-size: clamp(36px, 4.6vw, 62px);
 
     font-weight: 500;
 
-    line-height: 0.9;
+    line-height: 1.08;
 
-    letter-spacing: -5px;
+    letter-spacing: -1px;
 
     color: #f8f6ee;
+    text-shadow: 0 4px 24px rgba(10, 35, 28, 0.5);
 }
 
 
 .stays-subtitle {
-    margin: 35px auto 0;
+    margin: 22px auto 0;
 
-    max-width: 700px;
+    max-width: 720px;
 
     font-family: "DM Sans", sans-serif;
 
-    font-size: 21px;
+    font-size: 17px;
 
     line-height: 1.7;
 
-    color: rgba(255, 255, 255, 0.9);
+    color: rgba(255, 255, 255, 0.94);
+    text-shadow: 0 2px 14px rgba(10, 35, 28, 0.55);
 }
 
 
@@ -1718,9 +1724,9 @@
 
 
     .stays-content h1 {
-        font-size: 60px;
+        font-size: 38px;
 
-        letter-spacing: -2px;
+        letter-spacing: -0.8px;
     }
 
 
@@ -1889,7 +1895,7 @@
 @media (max-width: 400px) {
 
     .stays-content h1 {
-        font-size: 52px;
+        font-size: 32px;
     }
 
 
